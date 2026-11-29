@@ -4,8 +4,6 @@
 > - Week 8: Monday 07.12.2026: Neural Network **Project**, Room MMC223, 09.00 - 16.00
 > - Week 8: **Thursday** 10.12.2026: Neural Network **Exam**
 
-
-
 ---
 
 ### Topics
@@ -15,6 +13,8 @@
 - **Tiny-2.1 Jigsaw:** Demonstrate our model variants, prepare expert explanations, and connect the components into one complete Transformer pipeline.
 - **Exam preparation:** Identify essential ideas from our earlier neural-network theory and labs, then propose questions and solutions for the exam.
 
+
+
 ----
 
 ### Morning
@@ -22,6 +22,8 @@
 - [Looped Transformers](./material/looped-transformers.md)
 - [Jigsaw Round 1: Share Our Tiny-2.1 Variants](./material/round1.md)
 - [Jigsaw Round 2: Become Transformer Experts](./material/round2.md)
+
+<img src="./material/img/self-assesment.png" width="50%">
 
 ----
 
@@ -114,14 +116,12 @@
   * Excellent for understanding backpropagation and layer mathematics by building a framework purely with NumPy before moving to PyTorch.
   * [Metropolia Finna E-Book](https://metropolia.finna.fi/Record/nelli15.4100000009347178) · [GitHub Code](https://github.com/SethHWeidman/DLFS_code)
 
-</details>
- -->
+</details> -->
+
+<!-- To avoid overcrowding and provide a better exam environment, exams will be organized into two groups, with a maximum of 16 students in the room at a time. Students will be assigned to groups pseudo-randomly. One group will take the exam in the morning and the other in the afternoon. Group assignments will be communicated next week.  -->
 
 
 <!-- 
-
-To avoid overcrowding and provide a better exam environment, exams will be organized into two groups, with a maximum of 16 students in the room at a time. Students will be assigned to groups pseudo-randomly. One group will take the exam in the morning and the other in the afternoon. Group assignments will be communicated next week. 
-
 
 - **ML workflow part 2**: book: Hands-On Machine Learning with Scikit-Learn and PyTorch, By Aurélien Géron
   - https://colab.research.google.com/github/ageron/handson-ml3/blob/main/
