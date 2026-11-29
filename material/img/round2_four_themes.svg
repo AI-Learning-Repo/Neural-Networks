@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1480" height="820" viewBox="0 0 1480 820" role="img" aria-label="Round 2 four expert themes A B C D">
+    <defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M 0 0 L 10 5 L 0 10 Z" fill="#16847a"/></marker></defs>
+    <rect width="1480" height="820" fill="#f8faf8"/>
+    <text x="64" y="72" font-size="37" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" fill="#213547" text-anchor="start">Round 2 · Four expert themes</text>
+<text x="64" y="113" font-size="20" font-family="DejaVu Sans, Arial, sans-serif" font-weight="normal" fill="#597181" text-anchor="start">Two tables prepare each theme; every member teaches all three concepts.</text>
+<rect x="72" y="158" width="642" height="275" rx="18" fill="#e7f0f9" stroke="#a7bac4" stroke-width="2"/>
+<rect x="96" y="181" width="58" height="58" rx="13" fill="#ffffff" stroke="#e7f0f9" stroke-width="0"/>
+<text x="125" y="221" font-size="29" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" fill="#213547" text-anchor="middle">A</text>
+<text x="176" y="207" font-size="18" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" fill="#597181" text-anchor="start">TABLES 1 + 2</text>
+<text x="97" y="273" font-size="29" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" fill="#213547" text-anchor="start">TEXT → VECTORS</text>
+<text x="102" y="320" font-size="20" font-family="DejaVu Sans, Arial, sans-serif" font-weight="normal" fill="#213547" text-anchor="start">1  Characters become IDs</text>
+<text x="102" y="354" font-size="20" font-family="DejaVu Sans, Arial, sans-serif" font-weight="normal" fill="#213547" text-anchor="start">2  Next-character targets</text>
+<text x="102" y="388" font-size="20" font-family="DejaVu Sans, Arial, sans-serif" font-weight="normal" fill="#213547" text-anchor="start">3  Embeddings + position</text>
+<rect x="764" y="158" width="642" height="275" rx="18" fill="#dff3ed" stroke="#a7bac4" stroke-width="2"/>
+<rect x="788" y="181" width="58" height="58" rx="13" fill="#ffffff" stroke="#dff3ed" stroke-width="0"/>
+<text x="817" y="221" font-size="29" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" fill="#213547" text-anchor="middle">B</text>
+<text x="868" y="207" font-size="18" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" fill="#597181" text-anchor="start">TABLES 3 + 4</text>
+<text x="789" y="273" font-size="29" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" fill="#213547" text-anchor="start">ATTENTION &amp; CONTEXT</text>
+<text x="794" y="320" font-size="20" font-family="DejaVu Sans, Arial, sans-serif" font-weight="normal" fill="#213547" text-anchor="start">1  Weighted information</text>
+<text x="794" y="354" font-size="20" font-family="DejaVu Sans, Arial, sans-serif" font-weight="normal" fill="#213547" text-anchor="start">2  Q / K / V + causal mask</text>
+<text x="794" y="388" font-size="20" font-family="DejaVu Sans, Arial, sans-serif" font-weight="normal" fill="#213547" text-anchor="start">3  Four parallel heads</text>
+<rect x="72" y="468" width="642" height="275" rx="18" fill="#fff1db" stroke="#a7bac4" stroke-width="2"/>
+<rect x="96" y="491" width="58" height="58" rx="13" fill="#ffffff" stroke="#fff1db" stroke-width="0"/>
+<text x="125" y="531" font-size="29" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" fill="#213547" text-anchor="middle">C</text>
+<text x="176" y="517" font-size="18" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" fill="#597181" text-anchor="start">TABLES 5 + 6</text>
+<text x="97" y="583" font-size="29" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" fill="#213547" text-anchor="start">INSIDE A BLOCK</text>
+<text x="102" y="630" font-size="20" font-family="DejaVu Sans, Arial, sans-serif" font-weight="normal" fill="#213547" text-anchor="start">1  RMSNorm before sublayers</text>
+<text x="102" y="664" font-size="20" font-family="DejaVu Sans, Arial, sans-serif" font-weight="normal" fill="#213547" text-anchor="start">2  Two residual shortcuts</text>
+<text x="102" y="698" font-size="20" font-family="DejaVu Sans, Arial, sans-serif" font-weight="normal" fill="#213547" text-anchor="start">3  MLP: 96 → 256 → 96</text>
+<rect x="764" y="468" width="642" height="275" rx="18" fill="#edeafa" stroke="#a7bac4" stroke-width="2"/>
+<rect x="788" y="491" width="58" height="58" rx="13" fill="#ffffff" stroke="#edeafa" stroke-width="0"/>
+<text x="817" y="531" font-size="29" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" fill="#213547" text-anchor="middle">D</text>
+<text x="868" y="517" font-size="18" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" fill="#597181" text-anchor="start">TABLES 7 + 8</text>
+<text x="789" y="583" font-size="29" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" fill="#213547" text-anchor="start">FROM BLOCKS TO ANSWER</text>
+<text x="794" y="630" font-size="20" font-family="DejaVu Sans, Arial, sans-serif" font-weight="normal" fill="#213547" text-anchor="start">1  Four sequential blocks</text>
+<text x="794" y="664" font-size="20" font-family="DejaVu Sans, Arial, sans-serif" font-weight="normal" fill="#213547" text-anchor="start">2  97 character scores</text>
+<text x="794" y="698" font-size="20" font-family="DejaVu Sans, Arial, sans-serif" font-weight="normal" fill="#213547" text-anchor="start">3  Predict → append → repeat</text>
+<text x="740" y="788" font-size="19" font-family="DejaVu Sans, Arial, sans-serif" font-weight="normal" fill="#597181" text-anchor="middle">Shared example: what is the capital of finland? + newline</text>
+    </svg>

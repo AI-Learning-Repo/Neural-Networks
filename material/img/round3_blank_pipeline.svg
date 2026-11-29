@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="905" viewBox="0 0 1600 905" role="img" aria-label="Fill in seven steps of the NLP Transformer pipeline">
+    <defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M 0 0 L 10 5 L 0 10 Z" fill="#16847a"/></marker></defs>
+    <rect width="1600" height="905" fill="#f8faf8"/>
+    <text x="56" y="62" font-size="34" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" fill="#213547" text-anchor="start">Round 3 activity · Complete the NLP pipeline</text>
+<text x="56" y="102" font-size="22" font-family="DejaVu Sans, Arial, sans-serif" font-weight="normal" fill="#597181" text-anchor="start">Common prompt: what is the capital of finland? + newline</text>
+<text x="56" y="138" font-size="19" font-family="DejaVu Sans, Arial, sans-serif" font-weight="normal" fill="#597181" text-anchor="start">Follow the arrows. The lower loop returns to the updated input after each predicted character.</text>
+<rect x="52" y="192" width="237" height="142" rx="18" fill="#e7f0f9" stroke="#a7bac4" stroke-width="2"/>
+<text x="72" y="224" font-size="17" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" fill="#597181" text-anchor="start">PROMPT</text>
+<text x="170.5" y="269" font-size="26" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" fill="#213547" text-anchor="middle">Question</text>
+<text x="170.5" y="301" font-size="19" font-family="DejaVu Sans, Arial, sans-serif" font-weight="normal" fill="#597181" text-anchor="middle">+ prompt newline</text>
+<rect x="367" y="192" width="237" height="142" rx="18" fill="#ffffff" stroke="#a7bac4" stroke-width="2"/>
+<text x="387" y="224" font-size="17" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" fill="#597181" text-anchor="start">STAGE 1</text>
+<line x1="398" y1="286" x2="573" y2="286" stroke="#a7bac4" stroke-width="2" stroke-linecap="round" />
+<rect x="682" y="192" width="237" height="142" rx="18" fill="#ffffff" stroke="#a7bac4" stroke-width="2"/>
+<text x="702" y="224" font-size="17" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" fill="#597181" text-anchor="start">STAGE 2</text>
+<line x1="713" y1="286" x2="888" y2="286" stroke="#a7bac4" stroke-width="2" stroke-linecap="round" />
+<rect x="997" y="192" width="237" height="142" rx="18" fill="#dff3ed" stroke="#a7bac4" stroke-width="2"/>
+<text x="1017" y="224" font-size="17" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" fill="#597181" text-anchor="start">STAGE 3</text>
+<line x1="1028" y1="286" x2="1203" y2="286" stroke="#a7bac4" stroke-width="2" stroke-linecap="round" />
+<rect x="1312" y="192" width="237" height="142" rx="18" fill="#ffffff" stroke="#a7bac4" stroke-width="2"/>
+<text x="1332" y="224" font-size="17" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" fill="#597181" text-anchor="start">STAGE 4</text>
+<line x1="1343" y1="286" x2="1518" y2="286" stroke="#a7bac4" stroke-width="2" stroke-linecap="round" />
+<line x1="294" y1="263" x2="358" y2="263" stroke="#16847a" stroke-width="3" stroke-linecap="round" marker-end="url(#arrow)"/>
+<line x1="609" y1="263" x2="673" y2="263" stroke="#16847a" stroke-width="3" stroke-linecap="round" marker-end="url(#arrow)"/>
+<line x1="924" y1="263" x2="988" y2="263" stroke="#16847a" stroke-width="3" stroke-linecap="round" marker-end="url(#arrow)"/>
+<line x1="1239" y1="263" x2="1303" y2="263" stroke="#16847a" stroke-width="3" stroke-linecap="round" marker-end="url(#arrow)"/>
+<rect x="1190" y="473" width="325" height="150" rx="18" fill="#ffffff" stroke="#a7bac4" stroke-width="2"/>
+<text x="1212" y="505" font-size="18" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" fill="#597181" text-anchor="start">STAGE 5</text>
+<line x1="1218" y1="571" x2="1487" y2="571" stroke="#a7bac4" stroke-width="2" stroke-linecap="round" />
+<rect x="780" y="473" width="325" height="150" rx="18" fill="#ffffff" stroke="#a7bac4" stroke-width="2"/>
+<text x="802" y="505" font-size="18" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" fill="#597181" text-anchor="start">STAGE 6</text>
+<line x1="808" y1="571" x2="1077" y2="571" stroke="#a7bac4" stroke-width="2" stroke-linecap="round" />
+<rect x="370" y="473" width="325" height="150" rx="18" fill="#dff3ed" stroke="#a7bac4" stroke-width="2"/>
+<text x="392" y="505" font-size="18" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" fill="#597181" text-anchor="start">STAGE 7</text>
+<line x1="398" y1="571" x2="667" y2="571" stroke="#a7bac4" stroke-width="2" stroke-linecap="round" />
+<path d="M 1430.5 340 V 464" fill="none" stroke="#16847a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<line x1="1182" y1="553" x2="1113" y2="553" stroke="#16847a" stroke-width="3" stroke-linecap="round" marker-end="url(#arrow)"/>
+<line x1="772" y1="553" x2="703" y2="553" stroke="#16847a" stroke-width="3" stroke-linecap="round" marker-end="url(#arrow)"/>
+<rect x="55" y="493" width="244" height="110" rx="18" fill="#fff1db" stroke="#a7bac4" stroke-width="2"/>
+<text x="177" y="539" font-size="25" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" fill="#213547" text-anchor="middle">STOP</text>
+<text x="177" y="574" font-size="17" font-family="DejaVu Sans, Arial, sans-serif" font-weight="normal" fill="#597181" text-anchor="middle">predicted newline</text>
+<line x1="362" y1="548" x2="308" y2="548" stroke="#16847a" stroke-width="3" stroke-linecap="round" marker-end="url(#arrow)"/>
+<text x="55" y="465" font-size="17" font-family="DejaVu Sans, Arial, sans-serif" font-weight="normal" fill="#597181" text-anchor="start">if predicted newline</text>
+<path d="M 532.5 629 V 795 H 25 V 382 H 485.5 V 343" fill="none" stroke="#16847a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<text x="690" y="766" font-size="19" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" fill="#16847a" text-anchor="start">Otherwise: append one character and run model again</text>
+<text x="800" y="860" font-size="19" font-family="DejaVu Sans, Arial, sans-serif" font-weight="normal" fill="#597181" text-anchor="middle">The correct factual answer is Helsinki; the model output is not guaranteed.</text>
+    </svg>

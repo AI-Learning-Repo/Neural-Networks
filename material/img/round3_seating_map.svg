@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1760" height="1020" viewBox="0 0 1760 1020" role="img" aria-label="Seating map for eight mixed Round 3 tables with A B C D experts">
+    <defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M 0 0 L 10 5 L 0 10 Z" fill="#16847a"/></marker></defs>
+    <rect width="1760" height="1020" fill="#f8faf8"/>
+    <text x="58" y="68" font-size="39" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" fill="#213547" text-anchor="start">Round 3 · New teaching tables</text>
+<text x="58" y="108" font-size="23" font-family="DejaVu Sans, Arial, sans-serif" font-weight="normal" fill="#597181" text-anchor="start">Each new table has one expert from A, B, C, and D.</text>
+<text x="58" y="145" font-size="21" font-family="DejaVu Sans, Arial, sans-serif" font-weight="normal" fill="#597181" text-anchor="start">Old T = original table  ·  P = person number (1–4)</text>
+<rect x="58" y="180" width="395" height="358" rx="18" fill="#ffffff" stroke="#a7bac4" stroke-width="2"/>
+<rect x="78" y="198" width="355" height="54" rx="12" fill="#e7f0f9" stroke="#e7f0f9" stroke-width="0"/>
+<text x="255" y="235" font-size="27" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" fill="#213547" text-anchor="middle">NEW TABLE 1</text>
+<rect x="78" y="264" width="52" height="41" rx="8" fill="#e7f0f9" stroke="#e7f0f9" stroke-width="0"/>
+<text x="104" y="292" font-size="21" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" fill="#213547" text-anchor="middle">A</text>
+<text x="153" y="292" font-size="23" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" fill="#213547" text-anchor="start">Old T1 / P1</text>
+<rect x="78" y="318" width="52" height="41" rx="8" fill="#dff3ed" stroke="#dff3ed" stroke-width="0"/>
+<text x="104" y="346" font-size="21" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" fill="#213547" text-anchor="middle">B</text>
+<text x="153" y="346" font-size="23" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" fill="#213547" text-anchor="start">Old T3 / P1</text>
+<rect x="78" y="372" width="52" height="41" rx="8" fill="#fff1db" stroke="#fff1db" stroke-width="0"/>
+<text x="104" y="400" font-size="21" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" fill="#213547" text-anchor="middle">C</text>
+<text x="153" y="400" font-size="23" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" fill="#213547" text-anchor="start">Old T5 / P1</text>
+<rect x="78" y="426" width="52" height="41" rx="8" fill="#edeafa" stroke="#edeafa" stroke-width="0"/>
+<text x="104" y="454" font-size="21" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" fill="#213547" text-anchor="middle">D</text>
+<text x="153" y="454" font-size="23" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" fill="#213547" text-anchor="start">Old T7 / P1</text>
+<rect x="485" y="180" width="395" height="358" rx="18" fill="#ffffff" stroke="#a7bac4" stroke-width="2"/>
+<rect x="505" y="198" width="355" height="54" rx="12" fill="#e7f0f9" stroke="#e7f0f9" stroke-width="0"/>
+<text x="682" y="235" font-size="27" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" fill="#213547" text-anchor="middle">NEW TABLE 2</text>
+<rect x="505" y="264" width="52" height="41" rx="8" fill="#e7f0f9" stroke="#e7f0f9" stroke-width="0"/>
+<text x="531" y="292" font-size="21" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" fill="#213547" text-anchor="middle">A</text>
+<text x="580" y="292" font-size="23" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" fill="#213547" text-anchor="start">Old T1 / P2</text>
+<rect x="505" y="318" width="52" height="41" rx="8" fill="#dff3ed" stroke="#dff3ed" stroke-width="0"/>
+<text x="531" y="346" font-size="21" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" fill="#213547" text-anchor="middle">B</text>
+<text x="580" y="346" font-size="23" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" fill="#213547" text-anchor="start">Old T3 / P2</text>
+<rect x="505" y="372" width="52" height="41" rx="8" fill="#fff1db" stroke="#fff1db" stroke-width="0"/>
+<text x="531" y="400" font-size="21" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" fill="#213547" text-anchor="middle">C</text>
+<text x="580" y="400" font-size="23" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" fill="#213547" text-anchor="start">Old T5 / P2</text>
+<rect x="505" y="426" width="52" height="41" rx="8" fill="#edeafa" stroke="#edeafa" stroke-width="0"/>
+<text x="531" y="454" font-size="21" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" fill="#213547" text-anchor="middle">D</text>
+<text x="580" y="454" font-size="23" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" fill="#213547" text-anchor="start">Old T7 / P2</text>
+<rect x="912" y="180" width="395" height="358" rx="18" fill="#ffffff" stroke="#a7bac4" stroke-width="2"/>
+<rect x="932" y="198" width="355" height="54" rx="12" fill="#e7f0f9" stroke="#e7f0f9" stroke-width="0"/>
+<text x="1109" y="235" font-size="27" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" fill="#213547" text-anchor="middle">NEW TABLE 3</text>
+<rect x="932" y="264" width="52" height="41" rx="8" fill="#e7f0f9" stroke="#e7f0f9" stroke-width="0"/>
+<text x="958" y="292" font-size="21" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" fill="#213547" text-anchor="middle">A</text>
+<text x="1007" y="292" font-size="23" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" fill="#213547" text-anchor="start">Old T1 / P3</text>
+<rect x="932" y="318" width="52" height="41" rx="8" fill="#dff3ed" stroke="#dff3ed" stroke-width="0"/>
+<text x="958" y="346" font-size="21" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" fill="#213547" text-anchor="middle">B</text>
+<text x="1007" y="346" font-size="23" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" fill="#213547" text-anchor="start">Old T3 / P3</text>
+<rect x="932" y="372" width="52" height="41" rx="8" fill="#fff1db" stroke="#fff1db" stroke-width="0"/>
+<text x="958" y="400" font-size="21" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" fill="#213547" text-anchor="middle">C</text>
+<text x="1007" y="400" font-size="23" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" fill="#213547" text-anchor="start">Old T5 / P3</text>
+<rect x="932" y="426" width="52" height="41" rx="8" fill="#edeafa" stroke="#edeafa" stroke-width="0"/>
+<text x="958" y="454" font-size="21" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" fill="#213547" text-anchor="middle">D</text>
+<text x="1007" y="454" font-size="23" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" fill="#213547" text-anchor="start">Old T7 / P3</text>
+<rect x="1339" y="180" width="395" height="358" rx="18" fill="#ffffff" stroke="#a7bac4" stroke-width="2"/>
+<rect x="1359" y="198" width="355" height="54" rx="12" fill="#e7f0f9" stroke="#e7f0f9" stroke-width="0"/>
+<text x="1536" y="235" font-size="27" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" fill="#213547" text-anchor="middle">NEW TABLE 4</text>
+<rect x="1359" y="264" width="52" height="41" rx="8" fill="#e7f0f9" stroke="#e7f0f9" stroke-width="0"/>
+<text x="1385" y="292" font-size="21" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" fill="#213547" text-anchor="middle">A</text>
+<text x="1434" y="292" font-size="23" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" fill="#213547" text-anchor="start">Old T1 / P4</text>
+<rect x="1359" y="318" width="52" height="41" rx="8" fill="#dff3ed" stroke="#dff3ed" stroke-width="0"/>
+<text x="1385" y="346" font-size="21" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" fill="#213547" text-anchor="middle">B</text>
+<text x="1434" y="346" font-size="23" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" fill="#213547" text-anchor="start">Old T3 / P4</text>
+<rect x="1359" y="372" width="52" height="41" rx="8" fill="#fff1db" stroke="#fff1db" stroke-width="0"/>
+<text x="1385" y="400" font-size="21" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" fill="#213547" text-anchor="middle">C</text>
+<text x="1434" y="400" font-size="23" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" fill="#213547" text-anchor="start">Old T5 / P4</text>
+<rect x="1359" y="426" width="52" height="41" rx="8" fill="#edeafa" stroke="#edeafa" stroke-width="0"/>
+<text x="1385" y="454" font-size="21" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" fill="#213547" text-anchor="middle">D</text>
+<text x="1434" y="454" font-size="23" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" fill="#213547" text-anchor="start">Old T7 / P4</text>
+<rect x="58" y="573" width="395" height="358" rx="18" fill="#ffffff" stroke="#a7bac4" stroke-width="2"/>
+<rect x="78" y="591" width="355" height="54" rx="12" fill="#e7f0f9" stroke="#e7f0f9" stroke-width="0"/>
+<text x="255" y="628" font-size="27" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" fill="#213547" text-anchor="middle">NEW TABLE 5</text>
+<rect x="78" y="657" width="52" height="41" rx="8" fill="#e7f0f9" stroke="#e7f0f9" stroke-width="0"/>
+<text x="104" y="685" font-size="21" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" fill="#213547" text-anchor="middle">A</text>
+<text x="153" y="685" font-size="23" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" fill="#213547" text-anchor="start">Old T2 / P1</text>
+<rect x="78" y="711" width="52" height="41" rx="8" fill="#dff3ed" stroke="#dff3ed" stroke-width="0"/>
+<text x="104" y="739" font-size="21" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" fill="#213547" text-anchor="middle">B</text>
+<text x="153" y="739" font-size="23" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" fill="#213547" text-anchor="start">Old T4 / P1</text>
+<rect x="78" y="765" width="52" height="41" rx="8" fill="#fff1db" stroke="#fff1db" stroke-width="0"/>
+<text x="104" y="793" font-size="21" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" fill="#213547" text-anchor="middle">C</text>
+<text x="153" y="793" font-size="23" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" fill="#213547" text-anchor="start">Old T6 / P1</text>
+<rect x="78" y="819" width="52" height="41" rx="8" fill="#edeafa" stroke="#edeafa" stroke-width="0"/>
+<text x="104" y="847" font-size="21" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" fill="#213547" text-anchor="middle">D</text>
+<text x="153" y="847" font-size="23" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" fill="#213547" text-anchor="start">Old T8 / P1</text>
+<rect x="485" y="573" width="395" height="358" rx="18" fill="#ffffff" stroke="#a7bac4" stroke-width="2"/>
+<rect x="505" y="591" width="355" height="54" rx="12" fill="#e7f0f9" stroke="#e7f0f9" stroke-width="0"/>
+<text x="682" y="628" font-size="27" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" fill="#213547" text-anchor="middle">NEW TABLE 6</text>
+<rect x="505" y="657" width="52" height="41" rx="8" fill="#e7f0f9" stroke="#e7f0f9" stroke-width="0"/>
+<text x="531" y="685" font-size="21" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" fill="#213547" text-anchor="middle">A</text>
+<text x="580" y="685" font-size="23" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" fill="#213547" text-anchor="start">Old T2 / P2</text>
+<rect x="505" y="711" width="52" height="41" rx="8" fill="#dff3ed" stroke="#dff3ed" stroke-width="0"/>
+<text x="531" y="739" font-size="21" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" fill="#213547" text-anchor="middle">B</text>
+<text x="580" y="739" font-size="23" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" fill="#213547" text-anchor="start">Old T4 / P2</text>
+<rect x="505" y="765" width="52" height="41" rx="8" fill="#fff1db" stroke="#fff1db" stroke-width="0"/>
+<text x="531" y="793" font-size="21" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" fill="#213547" text-anchor="middle">C</text>
+<text x="580" y="793" font-size="23" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" fill="#213547" text-anchor="start">Old T6 / P2</text>
+<rect x="505" y="819" width="52" height="41" rx="8" fill="#edeafa" stroke="#edeafa" stroke-width="0"/>
+<text x="531" y="847" font-size="21" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" fill="#213547" text-anchor="middle">D</text>
+<text x="580" y="847" font-size="23" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" fill="#213547" text-anchor="start">Old T8 / P2</text>
+<rect x="912" y="573" width="395" height="358" rx="18" fill="#ffffff" stroke="#a7bac4" stroke-width="2"/>
+<rect x="932" y="591" width="355" height="54" rx="12" fill="#e7f0f9" stroke="#e7f0f9" stroke-width="0"/>
+<text x="1109" y="628" font-size="27" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" fill="#213547" text-anchor="middle">NEW TABLE 7</text>
+<rect x="932" y="657" width="52" height="41" rx="8" fill="#e7f0f9" stroke="#e7f0f9" stroke-width="0"/>
+<text x="958" y="685" font-size="21" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" fill="#213547" text-anchor="middle">A</text>
+<text x="1007" y="685" font-size="23" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" fill="#213547" text-anchor="start">Old T2 / P3</text>
+<rect x="932" y="711" width="52" height="41" rx="8" fill="#dff3ed" stroke="#dff3ed" stroke-width="0"/>
+<text x="958" y="739" font-size="21" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" fill="#213547" text-anchor="middle">B</text>
+<text x="1007" y="739" font-size="23" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" fill="#213547" text-anchor="start">Old T4 / P3</text>
+<rect x="932" y="765" width="52" height="41" rx="8" fill="#fff1db" stroke="#fff1db" stroke-width="0"/>
+<text x="958" y="793" font-size="21" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" fill="#213547" text-anchor="middle">C</text>
+<text x="1007" y="793" font-size="23" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" fill="#213547" text-anchor="start">Old T6 / P3</text>
+<rect x="932" y="819" width="52" height="41" rx="8" fill="#edeafa" stroke="#edeafa" stroke-width="0"/>
+<text x="958" y="847" font-size="21" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" fill="#213547" text-anchor="middle">D</text>
+<text x="1007" y="847" font-size="23" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" fill="#213547" text-anchor="start">Old T8 / P3</text>
+<rect x="1339" y="573" width="395" height="358" rx="18" fill="#ffffff" stroke="#a7bac4" stroke-width="2"/>
+<rect x="1359" y="591" width="355" height="54" rx="12" fill="#e7f0f9" stroke="#e7f0f9" stroke-width="0"/>
+<text x="1536" y="628" font-size="27" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" fill="#213547" text-anchor="middle">NEW TABLE 8</text>
+<rect x="1359" y="657" width="52" height="41" rx="8" fill="#e7f0f9" stroke="#e7f0f9" stroke-width="0"/>
+<text x="1385" y="685" font-size="21" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" fill="#213547" text-anchor="middle">A</text>
+<text x="1434" y="685" font-size="23" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" fill="#213547" text-anchor="start">Old T2 / P4</text>
+<rect x="1359" y="711" width="52" height="41" rx="8" fill="#dff3ed" stroke="#dff3ed" stroke-width="0"/>
+<text x="1385" y="739" font-size="21" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" fill="#213547" text-anchor="middle">B</text>
+<text x="1434" y="739" font-size="23" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" fill="#213547" text-anchor="start">Old T4 / P4</text>
+<rect x="1359" y="765" width="52" height="41" rx="8" fill="#fff1db" stroke="#fff1db" stroke-width="0"/>
+<text x="1385" y="793" font-size="21" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" fill="#213547" text-anchor="middle">C</text>
+<text x="1434" y="793" font-size="23" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" fill="#213547" text-anchor="start">Old T6 / P4</text>
+<rect x="1359" y="819" width="52" height="41" rx="8" fill="#edeafa" stroke="#edeafa" stroke-width="0"/>
+<text x="1385" y="847" font-size="21" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" fill="#213547" text-anchor="middle">D</text>
+<text x="1434" y="847" font-size="23" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" fill="#213547" text-anchor="start">Old T8 / P4</text>
+<text x="880" y="981" font-size="22" font-family="DejaVu Sans, Arial, sans-serif" font-weight="normal" fill="#597181" text-anchor="middle">One person from each original table moves to exactly one new table.</text>
+    </svg>

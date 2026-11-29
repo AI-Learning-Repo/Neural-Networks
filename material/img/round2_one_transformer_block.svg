@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1350" height="1120" viewBox="0 0 1350 1120" role="img" aria-label="Tiny-2.1 pre-norm block with two residual shortcuts">
+    <defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M 0 0 L 10 5 L 0 10 Z" fill="#16847a"/></marker></defs>
+    <rect width="1350" height="1120" fill="#f8faf8"/>
+    <text x="60" y="65" font-size="35" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" fill="#213547" text-anchor="start">Inside ONE Tiny-2.1 Transformer block</text>
+<text x="60" y="102" font-size="20" font-family="DejaVu Sans, Arial, sans-serif" font-weight="normal" fill="#597181" text-anchor="start">The two shortcuts bypass different sublayers.</text>
+<rect x="425" y="136" width="525" height="74" rx="18" fill="#ffffff" stroke="#a7bac4" stroke-width="2"/>
+<text x="687.5" y="181" font-size="24" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" fill="#213547" text-anchor="middle">Input x  ·  (B, T, 96)</text>
+<line x1="687.5" y1="215" x2="687.5" y2="242" stroke="#16847a" stroke-width="3" stroke-linecap="round" marker-end="url(#arrow)"/>
+<rect x="425" y="250" width="525" height="74" rx="18" fill="#e7f0f9" stroke="#a7bac4" stroke-width="2"/>
+<text x="687.5" y="295" font-size="24" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" fill="#213547" text-anchor="middle">RMSNorm n1</text>
+<line x1="687.5" y1="329" x2="687.5" y2="356" stroke="#16847a" stroke-width="3" stroke-linecap="round" marker-end="url(#arrow)"/>
+<rect x="425" y="364" width="525" height="74" rx="18" fill="#dff3ed" stroke="#a7bac4" stroke-width="2"/>
+<text x="687.5" y="409" font-size="24" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" fill="#213547" text-anchor="middle">Four-head causal attention</text>
+<line x1="687.5" y1="443" x2="687.5" y2="470" stroke="#16847a" stroke-width="3" stroke-linecap="round" marker-end="url(#arrow)"/>
+<rect x="425" y="478" width="525" height="74" rx="18" fill="#fff1db" stroke="#a7bac4" stroke-width="2"/>
+<text x="687.5" y="523" font-size="21" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" fill="#213547" text-anchor="middle">First residual:  x_mid = x + attention</text>
+<line x1="687.5" y1="557" x2="687.5" y2="584" stroke="#16847a" stroke-width="3" stroke-linecap="round" marker-end="url(#arrow)"/>
+<rect x="425" y="592" width="525" height="74" rx="18" fill="#e7f0f9" stroke="#a7bac4" stroke-width="2"/>
+<text x="687.5" y="637" font-size="24" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" fill="#213547" text-anchor="middle">RMSNorm n2</text>
+<line x1="687.5" y1="671" x2="687.5" y2="698" stroke="#16847a" stroke-width="3" stroke-linecap="round" marker-end="url(#arrow)"/>
+<rect x="425" y="706" width="525" height="74" rx="18" fill="#edeafa" stroke="#a7bac4" stroke-width="2"/>
+<text x="687.5" y="751" font-size="21" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" fill="#213547" text-anchor="middle">MLP:  f1 → ReLU → f2  (96 → 256 → 96)</text>
+<line x1="687.5" y1="785" x2="687.5" y2="812" stroke="#16847a" stroke-width="3" stroke-linecap="round" marker-end="url(#arrow)"/>
+<rect x="425" y="820" width="525" height="74" rx="18" fill="#fff1db" stroke="#a7bac4" stroke-width="2"/>
+<text x="687.5" y="865" font-size="21" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" fill="#213547" text-anchor="middle">Second residual:  x_out = x_mid + MLP</text>
+<line x1="687.5" y1="899" x2="687.5" y2="926" stroke="#16847a" stroke-width="3" stroke-linecap="round" marker-end="url(#arrow)"/>
+<rect x="425" y="934" width="525" height="74" rx="18" fill="#ffffff" stroke="#a7bac4" stroke-width="2"/>
+<text x="687.5" y="979" font-size="24" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" fill="#213547" text-anchor="middle">Block output  ·  (B, T, 96)</text>
+<path d="M 425 173 H 224 V 515 H 413" fill="none" stroke="#16847a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<text x="57" y="319" font-size="22" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" fill="#16847a" text-anchor="start">Shortcut 1</text>
+<text x="57" y="351" font-size="19" font-family="DejaVu Sans, Arial, sans-serif" font-weight="normal" fill="#597181" text-anchor="start">carry original x</text>
+<path d="M 950 515 H 1112 V 857 H 962" fill="none" stroke="#16847a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<text x="1133" y="644" font-size="21" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" fill="#16847a" text-anchor="start">Shortcut 2</text>
+<text x="1133" y="677" font-size="18" font-family="DejaVu Sans, Arial, sans-serif" font-weight="normal" fill="#597181" text-anchor="start">carry x_mid</text>
+<text x="675" y="1067" font-size="20" font-family="DejaVu Sans, Arial, sans-serif" font-weight="normal" fill="#597181" text-anchor="middle">Pre-norm means normalization occurs BEFORE each sublayer.</text>
+    </svg>
