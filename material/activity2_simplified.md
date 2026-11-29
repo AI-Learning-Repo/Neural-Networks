@@ -16,6 +16,19 @@ This simplified worksheet is designed for beginners. Most tasks follow the patte
 
 You do **not** need to implement Tiny-2.1 from scratch.
 
+**Helpful visualizations:** 
+
+| Visualization | What it shows | Link |
+|---|---|---|
+| **6 — RMSNorm** | Normalizing values and learned gain | [Open Visualization 6](https://ai-learning-repo.github.io/resources/demo/nlp/visualization_6_rmsnorm.html) |
+| **7 — Residual Connections** | The shortcut paths | [Open Visualization 7](https://ai-learning-repo.github.io/resources/demo/nlp/visualization_7_residual_connections.html) |
+| **8a — Feed-Forward MLP** | Linear layers and ReLU | [Open Visualization 8a](https://ai-learning-repo.github.io/resources/demo/nlp/visualization_8a_feed_forward_mlp.html) |
+| **8b — Complete Transformer Block** | How the components connect and stack | [Open Visualization 8b](https://ai-learning-repo.github.io/resources/demo/nlp/visualization_8b_complete_transformer_block.html) |
+| **9a — Weight Tying** | Turning a vector into character scores | [Open Visualization 9a](https://ai-learning-repo.github.io/resources/demo/nlp/visualization_9a_weight_tying.html) |
+| **9b — Autoregressive Generation** | Predict, append, repeat, stop | [Open Visualization 9b](https://ai-learning-repo.github.io/resources/demo/nlp/visualization_9b_autoregressive_generation.html) |
+| **10 — Quantization** | Optional background on a smaller model file | [Open Visualization 10](https://ai-learning-repo.github.io/resources/demo/nlp/visualization_10_quantization.html) |
+
+
 ---
 
 ## Part A — Run and Explore Tiny-2.1

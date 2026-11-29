@@ -19,6 +19,16 @@ By the end of this activity, you should be able to:
 
 **Helpful visualizations:** Visualization 1 (generation and training), Visualization 2 (embeddings), Visualization 3 (similarity attention), Visualization 4 (Q/K/V and causal attention), and Visualization 5 (multi-head attention).
 
+| Visualization | What it shows | Link |
+|---|---|---|
+| **1 — Generation and Training** | Predicting characters and training targets | [Open Visualization 1](https://ai-learning-repo.github.io/resources/demo/nlp/visualization_1_generation_and_training.html) |
+| **2 — Token and Position Embeddings** | Character and position vectors | [Open Visualization 2](https://ai-learning-repo.github.io/resources/demo/nlp/visualization_2_token_and_position_embeddings.html) |
+| **3 — Similarity Attention** | Similarity scores, softmax, context | [Open Visualization 3](https://ai-learning-repo.github.io/resources/demo/nlp/visualization_3_similarity_attention.html) |
+| **4 — Q/K/V and Causal Attention** | Learned projections and looking only backward | [Open Visualization 4](https://ai-learning-repo.github.io/resources/demo/nlp/visualization_4_qkv_causal_attention.html) |
+| **5 — Multi-Head Attention** | Scaling and four parallel heads | [Open Visualization 5](https://ai-learning-repo.github.io/resources/demo/nlp/visualization_5_multihead_attention.html) |
+
+
+
 ```mermaid
 flowchart TD
     A["Part A: Run Tiny-2.1"] --> B1["B1: Characters and next-character targets"]
@@ -27,6 +37,7 @@ flowchart TD
     B3 --> B4["B4: Query, Key, Value + causal mask"]
     B4 --> B5["B5: Four attention heads"]
 ```
+
 
 ---
 
