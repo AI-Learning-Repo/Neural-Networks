@@ -1,6 +1,6 @@
-# Round 3 — Shared Group Activity: One Question, One Transformer
+# Shared Group Activity: One Question, One Transformer
 
-**Complete together at your Round 3 table (Themes A, B, C, and D).**  
+**Complete together at your table (Themes A, B, C, and D).**  
 This is a collaborative analysis and tracing activity.
 
 **Standard reference prompt:**

@@ -3,7 +3,7 @@
 
 ## Your Mission
 
-Work with your table to master **one specific stage of how Tiny-2.1 processes language**. In Round 3, you will move to a newly formed table and teach this topic to three peers who studied the other components.
+Work with your table to master **one specific stage of how Tiny-2.1 processes language**. You will move to a newly formed table and teach this topic to three peers who studied the other components.
 
 **Every member at your table must be able to teach the entire assigned theme.** Do not split your theme into sub-tasks where individuals only understand one fragment.
 

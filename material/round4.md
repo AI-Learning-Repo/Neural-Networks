@@ -1,12 +1,11 @@
 
-# Jigsaw Round 1 — Share Your Tiny-2.1 Variant
+# Jigsaw Round 4 — Share Your Tiny-2.1 Variant
 
 
 ## Goal
 
 Explain **what you built, why you made those design choices, and what your experimental evidence shows**. Learn how three other students approached the same assignment.
 
-You are **not** starting a new programming task. Bring your existing code, dataset, notebook, slides, logs, results, and trained model checkpoint.
 
 ## How this round works
 
@@ -16,13 +15,12 @@ You are **not** starting a new programming task. Bring your existing code, datas
 4. Repeat this process for Presenters 2, 3, and 4.
 5. After all four presentations, compare your models and record your table's key findings.
 
-**Discussion rule:** Ask for explanations and concrete evidence, not simple yes/no answers. An experiment that failed still provides valuable insight. If a requirement was not completed, state clearly what was attempted and what remains unresolved—do not invent results.
+**Discussion rule:** Ask for explanations and concrete evidence, not simple yes/no answers. An experiment that failed still provides valuable insight. If a requirement was not completed, state clearly what was attempted and what remains unresolved.
 
 ---
 
 ## 1. Presenter — Your 10-Minute Showcase
 
-Use your **3–5 slides or one-page visual summary** from the homework. A short live demo is encouraged; saved outputs or logs are completely acceptable if running live is impractical.
 
 | Topic | What to cover |
 |---|---|
@@ -122,4 +120,3 @@ Complete this comparison table as a group after all presentations are finished. 
 
    _Response:_
 
-**Before moving to Round 2:** Confirm that every member has presented their work and that everyone can describe at least one key architectural difference among the four models.

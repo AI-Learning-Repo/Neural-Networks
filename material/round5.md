@@ -1,4 +1,4 @@
-# Round 4 — Exam Question Bank Workshop
+# Round 5 — Exam Question Bank Workshop
 
 
 ## Purpose
@@ -22,7 +22,7 @@ The exam evaluates conceptual understanding and practical implementation across 
 ### The Question Bank Agreement
 
 * **Exam Selection:** At least **50% of the total marks** on each exam version (morning and afternoon) will be drawn or adapted directly from the high-quality questions contributed during this workshop. Final questions may vary in parameter values, dataset choice, or wording, but the core tasks will remain equivalent.
-* **Shared Practice Resource:** After the workshop, the teaching staff will consolidate, edit, and publish the verified question submissions into a shared study bank accessible to the entire class.
+
 
 ### Strict Scope Boundaries
 
@@ -32,8 +32,8 @@ The exam evaluates conceptual understanding and practical implementation across 
   3. Convolutional neural networks (CNNs).
 * **Excluded Topics:** Transformers will **not** appear on the exam (evaluated via homework and Rounds 1–3). Pretrained foundation models, transfer learning, and optional extensions are also excluded.
 * **Calculations:** Mathematical arithmetic is capped at **5–10% of total exam marks**. Prioritize conceptual reasoning and structural understanding over lengthy manual derivations.
-* **Part Separation:** A question must belong strictly to **Part 1 (Closed-Book)** or **Part 2 (Colab)**—never both. Part 1 questions may ask students to interpret a small provided code snippet or diagram, but must not require writing executable code.
-* **Plotting:** Students will **not** be asked to write Matplotlib or Seaborn plotting code from scratch. Questions may provide generated curves and ask students to diagnose training dynamics.
+* **Part Separation:** A question must belong strictly to **Part 1 (Closed-Book)** or **Part 2 (Colab)**—never both. Part 1 questions may ask to interpret a small provided code snippet or diagram, but must not require writing executable code.
+
 
 ---
 
@@ -85,24 +85,23 @@ For **each** question, provide:
 3. **Marking Rubric:** Total marks and specific criteria detailing how partial and full credit are awarded.
 4. **Curriculum Reference:** The specific theory section, activity, or notebook this question targets.
 
-*Design recommendations:* Prioritize questions that ask students to **explain mechanisms, compare two scenarios, diagnose a failure mode, or interpret a small diagram or output table**. Avoid obscure trivia, trick questions, or memorization of raw syntax.
+*Design recommendations:* Prioritize questions that ask to **explain mechanisms, compare two scenarios, diagnose a failure mode, or interpret a small diagram or output table**. Avoid obscure trivia, trick questions, or memorization of raw syntax.
 
 ---
 
 ### Task C — Author One Colab Coding Challenge (Part 2)
 
-Design **one hands-on programming challenge** suitable for an 80-minute Colab session where Gemini is available. Because students have access to AI assistance, the challenge must assess whether they can **execute, modify, verify, and interpret** code rather than simply recalling boilerplate syntax.
+Design **one hands-on programming challenge** suitable for an 80-minute Colab session where Gemini is available. Because we have access to AI assistance, the challenge must assess whether they can **execute, modify, verify, and interpret** code rather than simply recalling boilerplate syntax.
 
 Your challenge must include:
-1. **Problem Statement:** What must the student build, modify, test, or compare?
-2. **Starting Code / Data:** What starter code, dataset loader, or architecture diagram is provided to the student?
+1. **Problem Statement:** What must be built, modified, tested, or compared?
+2. **Starting Code / Data:** What starter code, dataset loader, or architecture diagram is provided?
 3. **Deliverables:** What cell outputs, evaluation metrics, or plots must be visible in the final notebook?
 4. **Reference Solution:** Clean, working code or a step-by-step implementation outline that another table can follow.
-5. **Verification Steps:** How does the student confirm their implementation is correct (e.g., `model.summary()` checks, tensor shape assertions, loss thresholds)?
+5. **Verification Steps:** How do you confirm their implementation is correct (e.g., `model.summary()` checks, tensor shape assertions, loss thresholds)?
 6. **Interpretation Prompt:** What 1–2 sentence conceptual explanation must accompany the output?
 7. **Marking Rubric:** Clear point distribution for code correctness, verification checks, and written explanations.
 
-*Scope check:* Keep the task tightly focused. It should take a student **15–20 minutes** to complete as one component of a multi-question coding exam.
 
 ---
 
@@ -136,15 +135,13 @@ Read the other table's questions and evaluate them against these criteria:
 - **Solvability:** Can you solve the concept questions using only the course material provided?
 - **Clarity:** Is the prompt free of ambiguous phrasing or hidden assumptions?
 - **Feasibility:** For the coding task, are the starter code, input shapes, and expected deliverables clearly specified?
-- **Rubric Precision:** Would two different teaching assistants award the same mark using the provided grading guide?
 
-Return your written feedback to the authoring table, and make necessary revisions before submitting.
 
 ---
 
 ## 5. Final Submission Instructions
 
-Submit **one email per table** before the end of Round 4. Designate one member to send the email with all four table members CC'd and listed by name in the body.
+Submit **one email per table**. Designate one member to send the email with all four table members CC'd and listed by name in the body.
 
 
 Use the template below directly in the email body, or attach a Markdown document (`.md`) or completed Colab notebook (`.ipynb`):

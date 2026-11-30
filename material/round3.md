@@ -17,9 +17,8 @@ No code execution or model training is required in this round. Use your Round 2 
 
 Each Round 3 table consists of one **Theme A** expert, one **Theme B** expert, one **Theme C** expert, and one **Theme D** expert.
 
-![Round 3 seating map](./img/round3_seating_map.svg)
+![Seating map](./img/round3_seating_map.svg)
 
-If you need assistance locating your table, consult the seating map or check with the teaching staff using your original Round 2 table number and assigned seat number (1–4).
 
 ## 2. Teach the Pipeline in Sequence (A → B → C → D)
 
@@ -41,7 +40,7 @@ Present your topics **in chronological order** so your table traces the true for
 
 ## 3. Complete the Shared Group Activity
 
-Open the **[Round 3 Activity Handout](round3_activity.md)**. Your table will submit **one completed copy** representing your combined work.
+Open the **[Activity Handout](./round3-activity.md)**. Your table will submit **one completed copy** representing your combined work.
 
 The activity tasks your table with:
 

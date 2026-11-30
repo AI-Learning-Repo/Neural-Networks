@@ -1,4 +1,4 @@
-<!-- # This Week in Brief
+# This Week in Brief
 
 > [!NOTE]  
 > - Week 8: Monday 07.12.2026: Neural Network **Project**, Room MMC223, 09.00 - 16.00
@@ -13,6 +13,7 @@
 - **Tiny-2.1 Jigsaw:** Demonstrate our model variants, prepare expert explanations, and connect the components into one complete Transformer pipeline.
 - **Exam preparation:** Identify essential ideas from our earlier neural-network theory and labs, then propose questions and solutions for the exam.
 
+<!-- To avoid overcrowding and provide a better exam environment, exams will be organized into two groups, with a maximum of 16 students in the room at a time. Students will be assigned to groups pseudo-randomly. One group will take the exam in the morning and the other in the afternoon. Group assignments will be communicated next week.  -->
 
 
 ----
@@ -20,8 +21,9 @@
 ### Morning
 
 - [Looped Transformers](./material/looped-transformers.md)
-- [Jigsaw Round 1: Share Our Tiny-2.1 Variants](./material/round1.md)
+  - Round 1
 - [Jigsaw Round 2: Become Transformer Experts](./material/round2.md)
+- [Jigsaw Round 3: Teach and Reconstruct the Transformer](./material/round3.md), [Group Activity](./material/round3-activity.md)
 
 <img src="./material/img/self-assesment.png" width="50%">
 
@@ -29,10 +31,8 @@
 
 ### Afternoon:
 
-- Jigsaw Round 3: Teach and Reconstruct the Transformer
-  - [Round 3: Peer Teaching Guide](./material/round3.md)
-  - [Round 3: Complete Transformer Group Activity](./material/round3_activity.md)
-- [Jigsaw Round 4: We Design Our Exam](./material/round4.md)
+- [Jigsaw Round 4: Share your Tiny-2.1 Variants](./material/round4.md)
+- [Jigsaw Round 5: Exam Workshop](./material/round5.md)
 
 ---
 
@@ -63,10 +63,7 @@
   * [Book Record — Metropolia Finna Library](https://metropolia.finna.fi/Record/nelli15.35136342700041)
   * [Code & Notebooks — `rasbt/LLMs-from-scratch`](https://github.com/rasbt/LLMs-from-scratch)
   * [Video Playlist (YouTube)](https://www.youtube.com/playlist?list=PLBwE3Q2KZ4kM)
-* **Stanford CS336 (Spring 2025)**
-  * [Course Website — Stanford CS336 (Spring 2025)](https://cs336.stanford.edu/spring2025/)
-  * [Lecture Code & Scripts — `stanford-cs336/lectures`](https://github.com/stanford-cs336/lectures)
-  * [Executable Lecture Tracer — `percyliang/edtrace`](https://github.com/percyliang/edtrace/)
+
 
 ### 3) A Reasoning Model (From Scratch)
   * [Book Record — Metropolia Finna Library](https://metropolia.finna.fi/Record/nelli15.5860000000794506)
@@ -116,12 +113,16 @@
   * Excellent for understanding backpropagation and layer mathematics by building a framework purely with NumPy before moving to PyTorch.
   * [Metropolia Finna E-Book](https://metropolia.finna.fi/Record/nelli15.4100000009347178) · [GitHub Code](https://github.com/SethHWeidman/DLFS_code)
 
-</details> -->
+</details>
 
-<!-- To avoid overcrowding and provide a better exam environment, exams will be organized into two groups, with a maximum of 16 students in the room at a time. Students will be assigned to groups pseudo-randomly. One group will take the exam in the morning and the other in the afternoon. Group assignments will be communicated next week.  -->
 
 
 <!-- 
+
+* **Stanford CS336 (Spring 2025)**
+  * [Course Website — Stanford CS336 (Spring 2025)](https://cs336.stanford.edu/spring2025/)
+  * [Lecture Code & Scripts — `stanford-cs336/lectures`](https://github.com/stanford-cs336/lectures)
+  * [Executable Lecture Tracer — `percyliang/edtrace`](https://github.com/percyliang/edtrace/)
 
 - **ML workflow part 2**: book: Hands-On Machine Learning with Scikit-Learn and PyTorch, By Aurélien Géron
   - https://colab.research.google.com/github/ageron/handson-ml3/blob/main/
