@@ -13,6 +13,10 @@
 - **Tiny-2.1 Jigsaw:** Demonstrate our model variants, prepare expert explanations, and connect the components into one complete Transformer pipeline.
 - **Exam preparation:** Identify essential ideas from our earlier neural-network theory and labs, then propose questions and solutions for the exam.
 
+
+<img src="./material/img/self-assesment.png" width="50%">
+
+
 <!-- To avoid overcrowding and provide a better exam environment, exams will be organized into two groups, with a maximum of 16 students in the room at a time. Students will be assigned to groups pseudo-randomly. One group will take the exam in the morning and the other in the afternoon. Group assignments will be communicated next week.  -->
 
 
@@ -20,12 +24,10 @@
 
 ### Morning
 
-- [Looped Transformers](./material/looped-transformers.md)
-  - Round 1
+- [Looped Transformers](./material/looped-transformers.md): Round 1
 - [Jigsaw Round 2: Become Transformer Experts](./material/round2.md)
 - [Jigsaw Round 3: Teach and Reconstruct the Transformer](./material/round3.md), [Group Activity](./material/round3-activity.md)
 
-<img src="./material/img/self-assesment.png" width="50%">
 
 ----
 
