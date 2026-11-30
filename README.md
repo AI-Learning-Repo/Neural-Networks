@@ -14,7 +14,7 @@
 - **Exam preparation:** Identify essential ideas from our earlier neural-network theory and labs, then propose questions and solutions for the exam.
 
 
-<img src="./material/img/self-assesment.png" width="50%">
+<a href="./material/self-assesment.xlsx"><img src="./material/img/self-assesment.png" width="50%"></a>
 
 
 <!-- To avoid overcrowding and provide a better exam environment, exams will be organized into two groups, with a maximum of 16 students in the room at a time. Students will be assigned to groups pseudo-randomly. One group will take the exam in the morning and the other in the afternoon. Group assignments will be communicated next week.  -->
