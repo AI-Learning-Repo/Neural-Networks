@@ -60,17 +60,18 @@
   * https://nlp.seas.harvard.edu/annotated-transformer/
 * Demystifying attention: https://youtu.be/eMlx5fFNoYc
 
-### 2) Language Modeling from Scratch
-* **Book, Notebooks & Video Playlist**
-  * [Book Record — Metropolia Finna Library](https://metropolia.finna.fi/Record/nelli15.35136342700041)
-  * [Code & Notebooks — `rasbt/LLMs-from-scratch`](https://github.com/rasbt/LLMs-from-scratch)
-  * [Video Playlist (YouTube)](https://www.youtube.com/playlist?list=PLBwE3Q2KZ4kM)
+### 2) Build a Large Language Model (From Scratch)
+
+* [Book Record — Metropolia Finna Library](https://metropolia.finna.fi/Record/nelli15.35136342700041)
+* [Code & Notebooks — `rasbt/LLMs-from-scratch`](https://github.com/rasbt/LLMs-from-scratch)
+* [Video Playlist (YouTube)](https://www.youtube.com/playlist?list=PLBwE3Q2KZ4kM)
 
 
 ### 3) A Reasoning Model (From Scratch)
-  * [Book Record — Metropolia Finna Library](https://metropolia.finna.fi/Record/nelli15.5860000000794506)
-  * [Code & Notebooks — `rasbt/LLMs-from-scratch`](https://github.com/rasbt/reasoning-from-scratch)
-  * [Video Playlist (YouTube)](https://www.youtube.com/playlist?list=PLfrHAQCRxtUs)
+
+* [Book Record — Metropolia Finna Library](https://metropolia.finna.fi/Record/nelli15.5860000000794506)
+* [Code & Notebooks — `rasbt/LLMs-from-scratch`](https://github.com/rasbt/reasoning-from-scratch)
+* [Video Playlist (YouTube)](https://www.youtube.com/playlist?list=PLfrHAQCRxtUs)
 
 </details>
 
