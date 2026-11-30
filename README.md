@@ -67,7 +67,7 @@
 * [Video Playlist (YouTube)](https://www.youtube.com/playlist?list=PLBwE3Q2KZ4kM)
 
 
-### 3) A Reasoning Model (From Scratch)
+### 3) Build a Reasoning Model (From Scratch)
 
 * [Book Record — Metropolia Finna Library](https://metropolia.finna.fi/Record/nelli15.5860000000794506)
 * [Code & Notebooks — `rasbt/LLMs-from-scratch`](https://github.com/rasbt/reasoning-from-scratch)
