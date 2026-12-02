@@ -41,7 +41,7 @@ D1: print("bias grad:", dz) for single-example case → must be -0.5 (edited)
 
 D2: Full-loop Final loss: printed (expect ~0.5081 after 40 completed updates). (edited)
 
-D3: Loss vs. update plot
+D3: Optional loss vs. update plot (plot not part of assessment) (edited)
 
 D4: Assertions pass
 
@@ -52,6 +52,19 @@ D4: Assertions pass
 db = np.mean(dz)
 b -= eta*db
 
+```
+
+Optional visualization (plot not part of assessment) (edited):
+
+```python
+import matplotlib.pyplot as plt
+plt.plot(range(1, len(loss_history) + 1), loss_history)
+plt.xlabel("Update")
+plt.ylabel("Binary cross-entropy loss")
+plt.show()
+```
+
+```python
 # Single-example check:
 x1, x2, yt = 2., 1., 1.
 w1 = w2 = b = 0.; eta = 0.1

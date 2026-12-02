@@ -1,4 +1,4 @@
-# Section 4 — Reusable dense networks
+# Section 4 — Reusable dense networks (extended version) (edited)
 
 The Python code blocks are shown in execution order. To run the exercise in Google Colab, copy each Python block into a code cell and execute the cells from top to bottom. Results from model training may vary.
 
@@ -33,19 +33,8 @@ The cell below loads both datasets and prints their raw shapes. Run it and read 
 
 ```python
 (xm_full, ym_full), (xm_test_raw, ym_test) = keras.datasets.mnist.load_data()
-import io, pandas as pd; from PIL import Image
-def load_cifar10():  # same data as keras.datasets.cifar10, from a mirror
-    url = "https://huggingface.co/api/datasets/uoft-cs/cifar10/parquet/plain_text/{}/0.parquet"
-    out = []
-    for split in ("train", "test"):
-        df = pd.read_parquet(url.format(split))
-        x = np.stack([np.array(Image.open(io.BytesIO(b["bytes"]))) for b in df["img"]])
-        out.append((x, df["label"].to_numpy(dtype="uint8").reshape(-1, 1)))
-    return tuple(out)
-try:  # (edited) fall back to the standard loader if the mirror fails
-    (xc_full, yc_full), (xc_test_raw, yc_test) = load_cifar10()
-except Exception:
-    (xc_full, yc_full), (xc_test_raw, yc_test) = keras.datasets.cifar10.load_data()
+# Use the standard Keras dataset loader (edited)
+(xc_full, yc_full), (xc_test_raw, yc_test) = keras.datasets.cifar10.load_data()
 
 for name, arr in [("MNIST images", xm_full), ("MNIST labels", ym_full),
                   ("CIFAR-10 images", xc_full), ("CIFAR-10 labels", yc_full)]:
@@ -122,7 +111,7 @@ def expected_params(input_shape, hidden_units, n_classes=10):
 # CHECK 2 — do not edit
 import inspect
 try:
-    _src = inspect.getsource(expected_params)
+    _src = inspect.getsource(expected_params)  # heuristic source check (edited)
     assert not any(w in _src for w in ("count_params", "build_dnn", "keras", "layers.")),         "expected_params must use the m*n + n formula, not Keras"
 except OSError:
     print("note: source of expected_params not available; the examiner will read it")
@@ -174,7 +163,7 @@ print("CHECK 3 passed")
 
 ## Task 4 — Shallow vs. deep, MNIST vs. CIFAR-10
 
-The helper below is the compile-and-fit code from Activity 1 with fewer epochs. It is already written. Do not change the epochs, batch size or learning rate, so results can be compared across students.
+The helper below is the compile-and-fit code from Activity 1 with fewer epochs. It is already written. Do not change the epochs, batch size or learning rate, so results can be compared across runs. (edited)
 
 Train **three** models, each built fresh with `keras.utils.set_random_seed(42)` immediately before building it:
 
@@ -224,7 +213,7 @@ Answer in the markdown cell below. Use the numbers from **your own** outputs.
 
 **5a.** In your table, `CIFAR_deep` has a whole extra hidden layer compared with `CIFAR_shallow`, yet its parameter count is less than 10% higher. Using the layer-by-layer counts (from `cifar_deep.summary()`, or computed with `m × n + n`), explain why. Answer in 1–2 sentences.
 
-**5b.** Use your Task 4 table. Compare the MNIST and CIFAR-10 validation accuracies, then the shallow and deep CIFAR-10 results. Give one reason, based on the data or on what `Flatten` does, why a Dense network finds CIFAR-10 harder. Answer in 2–3 sentences.
+**5b.** Use your Task 4 table. Compare the MNIST and CIFAR-10 validation accuracies, then the shallow and deep CIFAR-10 results. Explain why CIFAR-10 may be more challenging for a Dense network, considering image complexity or the absence of explicit local connectivity and spatial weight sharing. (edited) Answer in 2–3 sentences.
 
 **5a.** _your answer_
 

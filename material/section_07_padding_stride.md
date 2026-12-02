@@ -85,6 +85,6 @@ In 1–2 sentences, explain why Dense(256) parameters increase from 295,168 to 4
 
 ## Model interpretation answer
 
-Using padding="same" in both convolutions (edited) yields a 7 x 7 x 32 tensor (1,568 flattened inputs instead of 1,152), increasing Dense(256) weights while Conv2D parameters depend only on kernel size and channel counts; consequently, baseline_cnn's (1152, 256) dense weight matrix is shape-incompatible with modified_cnn.
+Using padding="same" in both convolutions (edited) yields a 7 x 7 x 32 tensor (1,568 flattened inputs instead of 1,152), increasing Dense(256) weights while Conv2D parameters depend only on kernel size and channel counts; consequently, baseline_cnn's (1152, 256) dense weight matrix is shape-incompatible with modified_cnn. The convolutional weights remain shape-compatible, but the complete baseline weights cannot be loaded directly. (edited)
 
 **Curriculum reference:** Activity 2 (Sec. 2, 3, 5); Theory 2 (Sec. 2.2, 4.3, 6.1–6.2)

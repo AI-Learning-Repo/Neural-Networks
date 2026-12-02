@@ -2,7 +2,7 @@
 
 **Core ideas from the submitted coding task:** MNIST's `28×28` grayscale input; CIFAR-10's `32×32×3` RGB input; tensor shapes, Flatten, fully connected layers, ReLU; reusable model builders; parameter counting.
 
-**Editorial note:** Neither submitted notebook contains separate closed-book questions. Questions 4.1 and 4.2 and their answers below are retained from the existing exam bank, not attributed to the students. The original submitted interpretation questions remain in the coding file.
+**Editorial note:** Questions 4.1 and 4.2 are retained from the existing exam bank. Additional interpretation questions are included in the coding exercises. (edited)
 
 ## Question 4.1 — Why do inputs have different shapes? 
 
@@ -16,4 +16,4 @@
 
 **Model answer:** No: compositions of affine transformations remain affine, so simply adding linear Dense layers does not create nonlinear input–output mappings. ReLU applies `max(0,z)` between layers, enabling nonlinear feature combinations.
 
-**Related coding practice:** See [Reusable dense networks](section_04_dense_models.md).
+**Related coding practice:** See [Reusable dense networks](section_04_dense_models.md) and its [extended version](section_04_dense_models_extended.md). (edited)

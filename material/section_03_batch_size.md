@@ -11,12 +11,12 @@ Using the provided 1D regression dataset ($N = 320$, true line $y = 2x + 1$) and
 1. Train two fresh models (one with `batch_size = 320`, one with `batch_size = 32`) for `10` epochs.
 2. Print each model's final MSE, learned `(w, b)`, and total update steps (`model.optimizer.iterations.numpy()`).
 3. Verify with `assert` statements that Full-Batch runs **10 steps** while Mini-Batch runs **100 steps** and reaches a much lower MSE.
-4. Plot both models' Training MSE vs. Epoch on the same chart and write a 1–2 sentence explanation of the result.
+4. Write a 1–2 sentence explanation of the result. Optionally plot both models' training MSE versus epoch (plot not part of assessment). (edited)
 
 ### Expected Notebook Deliverables
 1. Printed output for both runs showing `batch_size`, `steps`, `final_mse`, `w`, and `b`.
 2. Passing `assert` verification output confirming `10` vs. `100` steps and accurate recovery of $w \approx 2.0, b \approx 1.0$ by the mini-batch run.
-3. One labeled plot showing both Training MSE curves across the 10 epochs.
+3. Optional labeled plot showing both training MSE curves across the 10 epochs (plot not part of assessment). (edited)
 4. A 1–2 sentence Markdown explanation answering the interpretation prompt.
 
 ### Starter Code / Data Provided
@@ -48,7 +48,7 @@ def build_model():
 #    (both for epochs=10 using SGD(learning_rate=0.05) and loss="mse").
 # 2. Print final MSE, learned w and b, and total optimizer steps for both runs.
 # 3. Verify step counts (10 vs 100) and convergence with assertions.
-# 4. Plot Training MSE vs. Epoch for both models.
+# 4. Explain the results; optionally plot training MSE (plot not part of assessment). (edited)
 ```
 
 ### Reference Solution
@@ -86,7 +86,7 @@ assert mini_res["final_mse"] < 0.05, "Mini-Batch should converge near the noise 
 assert abs(mini_res["w"] - 2.0) < 0.1 and abs(mini_res["b"] - 1.0) < 0.1
 print("All verification checks passed!")
 
-# Plot comparison
+# Optional plot comparison (plot not part of assessment) (edited)
 plt.figure(figsize=(7.5, 4))
 plt.plot(range(1, EPOCHS + 1), full_res["losses"], marker="o", label="Full-Batch (B=320, 10 steps)")
 plt.plot(range(1, EPOCHS + 1), mini_res["losses"], marker="s", label="Mini-Batch (B=32, 100 steps)")
@@ -99,6 +99,8 @@ plt.show()
 ```
 
 ## Interpret
+
+The training loss recorded during an epoch aggregates batch losses as parameters change. The final MSE is evaluated separately with the final model parameters. (edited)
 
 **Model answer:** For 320 observations, `ceil(320/320)=1` and `ceil(320/32)=10` updates per epoch, giving 10 and 100 steps over ten epochs. The mini-batch model may approach the true coefficients faster *in epochs* here because it updates ten times more often. This is not a universal proof that mini-batches always win in time or final accuracy.
 

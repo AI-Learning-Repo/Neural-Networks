@@ -6,11 +6,11 @@
 
 **Question:** What is the order of layers in a basic CNN classifier?
 
-**Model answer:** Conv → Pool → Flatten → Dense → Softmax is one common order in a basic CNN classifier, not a mandatory order for every CNN. (edited)
+**Model answer:** Conv2D(ReLU) → MaxPooling2D → Flatten → Dense(ReLU) → Dense(Softmax) is one common order in a basic CNN classifier, not a mandatory order for every CNN. (edited)
 
-## Question 8.2 — Why do we need a Flatten layer before the Dense layer?
+## Question 8.2 — What is the purpose of Flatten before the Dense layer in this CNN classifier? (edited)
 
-**Question:** Why do we need a Flatten layer before the Dense layer?
+**Question:** What is the purpose of Flatten before the Dense layer in this CNN classifier? (edited)
 
 **Model answer:** For this whole-image classifier, Flatten turns the 3D feature maps into one long vector per image. Dense layers can also accept higher-rank inputs and operate along the last axis, so they do not always require a 1D vector. (edited)
 
@@ -20,9 +20,9 @@
 
 **Model answer:** One probability per class. The values are between 0 and 1 and sum to 1.
 
-## Question 8.4 — How many neurons should the final Dense layer have in a 10-class problem?
+## Question 8.4 — How many neurons should the final Dense layer of a standard softmax classifier have in a 10-class problem? (edited)
 
-**Question:** How many neurons should the final Dense layer have in a 10-class problem?
+**Question:** How many neurons should the final Dense layer of a standard softmax classifier have in a 10-class problem? (edited)
 
 **Model answer:** Ten, one per class.
 
@@ -30,7 +30,7 @@
 
 **Question:** What is the purpose of a pooling layer?
 
-**Model answer:** Max pooling reduces the spatial size (height and width) and keeps the strongest features within each pooling window. This lowers computation and gives limited local shift tolerance, not guaranteed translation invariance. Average pooling instead computes the average within each window. (edited)
+**Model answer:** Max pooling selects the maximum activation within each pooling window. When configured to downsample, such as with a 2 × 2 window and stride 2, it reduces spatial dimensions and the computational cost of subsequent layers. It gives limited local shift tolerance, not guaranteed translation invariance. Average pooling instead computes the average within each window. (edited)
 
 ## Question 8.6 — Name one way to reduce overfitting in a CNN.
 
@@ -44,18 +44,18 @@
 ```text
 Input (28×28×1)
     ↓
-Conv2D(32, 3×3)
+Conv2D(32, 3×3, activation="relu")
     ↓
 MaxPooling2D(2×2)
     ↓
 Flatten
     ↓
-Dense(128)
+Dense(128, activation="relu")
     ↓
 Dense(10, activation="softmax")
 ```
 
-The final Dense layer and its softmax activation are shown together. (edited)
+ReLU activations are shown in the convolution and hidden Dense layers; the final Dense layer and its softmax activation are shown together. (edited)
 
 Explain the role of each layer in the classification pipeline.
 

@@ -4,11 +4,11 @@
 
 ## Question 2.1 — Classification vs. Regression Outputs
 
-**Question:** How does the final output of a binary classification model differ from the output of a regression model?
+**Question:** How does the output of a sigmoid-based binary classification model differ from the output of a linear regression model? (edited)
 
 **Model answer:** A linear regression model outputs a continuous, unrestricted numerical value directly from its weighted sum, whereas a sigmoid-based binary classification model passes that score through a sigmoid activation to output an estimated probability strictly between $0$ and $1$ (representing the likelihood of class 1). (edited)
 
-## Question 2.2 — Classification vs. Regression Outputs
+## Question 2.2 — Classification thresholds (edited)
 
 **Question:** When turning a predicted probability into a final class prediction after training, what is the role of a classification threshold (such as 0.5)?
 
@@ -68,4 +68,4 @@
 
 **Model answer:** BCE imposes a very large penalty that grows steeply toward infinity as the predicted probability approaches the wrong extreme (for example, predicting $p = 0.99$ when $y = 0$ yields $-\ln(1 - 0.99) = -\ln(0.01) \approx 4.6052$).
 
-**Related coding practice:** Table 2 submitted concept checks but no Colab question. The shared practice pack therefore does **not** attribute a coding task to Table 2. Table 1's classifier bias-update coding guide is a suitable nearby practice activity.
+**Related coding practice:** See [Bias update in a binary classifier](section_01_bias_update.md). (edited)
