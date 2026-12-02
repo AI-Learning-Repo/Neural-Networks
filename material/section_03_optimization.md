@@ -33,4 +33,4 @@ Three identical models are trained on the same regression dataset for 5 epochs u
 
 **Model answer:** A most plausibly uses `0.0001` (tiny updates and slow progress), B `0.05` (rapid, stable decrease), and C `2.0` (overshoot or numerical instability and diverging loss). For C, reduce the learning rate and verify that loss becomes finite and decreases consistently. This is an interpretation of illustrative curves, not a universal mapping for every dataset.
 
-**Related coding practice:** Compare a full batch of 320 examples with mini-batches of 32 for 10 epochs using SGD. The *step-count* prediction is exact: 10 versus 100 updates. Whether one run attains a specific MSE depends on its data, random order and runtime. See [Full-batch and mini-batch optimization](../part_b_coding/section_03_batch_size.md).
+**Related coding practice:** Compare a full batch of 320 examples with mini-batches of 32 for 10 epochs using SGD. The *step-count* prediction is exact: 10 versus 100 updates. Whether one run attains a specific MSE depends on its data, random order and runtime. See [Full-batch and mini-batch optimization](section_03_batch_size.md).

@@ -1,10 +1,12 @@
 # Exam practice bank
 
-The questions prepared during the exam-design workshop have been reviewed for accuracy, clarity and consistency. Some overlapping questions were combined. 
+These questions and coding exercises were prepared during the exam-design workshop. As different groups prepared their questions independently, some questions overlap in content. Modifications to the original submissions are marked as **(edited)**.
 
-The final exams will use selected ideas from the bank, potentially with changed examples, datasets, parameter values or wording; exact practice prompts are not guaranteed to appear.
+The practice bank is organized into **eight thematic sections** and contains **38 closed-book practice questions** (including multi-part questions) and **six worked coding exercises**.
 
-The bank contains **29 closed-book practice questions across eight sections** and **six worked coding exercises, all in Markdown**. 
+The final exams will draw on selected concepts and question types from this bank, potentially with modified examples, datasets, parameter values or wording. The practice questions are not guaranteed to appear in their original form. At least 50% of the exam will come from your selection, and the actual proportion is expected to be considerably higher.
+
+Focus on understanding the underlying concepts and applying your knowledge rather than memorizing the model answers.
 
 ## Part A — Closed-book questions by section
 
