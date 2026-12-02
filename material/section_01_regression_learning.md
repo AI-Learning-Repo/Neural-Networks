@@ -2,40 +2,61 @@
 
 **Core ideas:** weighted-sum prediction; linear regression output; signed error versus squared-error loss; gradients; backpropagation versus parameter updates; learning-rate behavior.
 
-## Question 1.1 — Why doesn't loss calculation change a weight? 
 
-**Question:** During a regression training step, a prediction and loss are calculated. Why are the parameters unchanged at this point? What do backpropagation and the optimizer do next?
+## Question 1.1 — Why doesn’t loss calculation change a weight?
 
-**Model answer:** A forward pass evaluates predictions using the current parameters, and a loss function assigns a penalty to the prediction error; neither operation updates weights. Backpropagation applies the chain rule to compute loss gradients. The optimizer then uses them (and an update rule such as `weight_new = weight_old − learning_rate × gradient`) to change trainable parameters. A gradient is local guidance, not a guarantee of a lower loss after every step.
+**Question:** Why does calculating the loss not change the parameters? Which operation actually updates the weights?
 
+**Model Answer:** The loss only measures how wrong the prediction is, and backpropagation only calculates the gradients; the weights are changed by the gradient descent update step, w_new = w_old − η × ∂L/∂w.
 
-## Question 1.2 — What happens when the learning rate changes?
+**Curriculum Reference:** Week 2 Demo 1 §2–4 ("Key distinction"); Week 2 Theory §2.3–2.5
 
-**Question:** Explain the purpose of the learning rate. Compare a very small and a very large learning rate.
+## Question 1.2 — What does the optimizer do?
 
-**Model answer:** It scales the parameter update relative to the calculated gradient. Very small values often make progress slow; excessively large values can overshoot, oscillate, or make loss diverge. There is no universal safe value for every problem.
+**Question:** What does the optimizer do?
 
+**Model Answer:** The optimizer uses the gradients from backpropagation to update the weights, using an update rule intended to lower the loss, with the learning rate controlling the update size (a single update is not guaranteed to lower the loss), for example SGD (edited): w_new = w_old − η × ∂L/∂w.
 
-## Question 1.3 — Ordinary derivative versus partial derivative 
+**Curriculum Reference:** Week 2 Demo 1 §4 ("Key distinction"); Week 2 Theory §2.5–2.7; Week 2 theory2.md §3
 
-**Question:** Why are partial derivatives needed when a model has several independently trainable weights? What remains fixed when computing `∂L/∂w₁`?
+## Question 1.3 — What happens when the learning rate changes?
 
-**Model answer:** An ordinary derivative describes change with respect to one variable. For a loss depending on multiple parameters, a partial derivative describes the loss sensitivity to one weight while other independent weights are held fixed. The collection of partial derivatives is the gradient. Inputs and targets for the fixed training example are also treated as fixed in the differentiation.
+**Question:** Why is the learning rate needed? What happens if it is too small or too large?
 
+**Model Answer:** The gradient gives the direction of steepest local increase and its magnitude; the learning rate scales the step in gradient descent. Too small can make training very slow, and too large can overshoot the minimum so the loss jumps around or grows (diverges). (edited)
 
-**Optional calculation practice:** For `L(w₁,w₂) = w₁² + 2w₂²`, `∂L/∂w₁ = 2w₁`, since `2w₂²` is constant with respect to `w₁`.
+**Curriculum Reference:** Week 2 Theory §2.7; Week 2 Demo 1 §8; Week 2 Activity 1 §8
 
-## Question 1.4 — Loss, optimizer and metric are different
+## Question 1.4 — Ordinary derivative versus partial derivative
 
-**Question:** In `model.compile(optimizer="adam", loss="mean_squared_error", metrics=["mae"])`, what does each component do?
+**Question:** What is the difference between an ordinary derivative and a partial derivative? (edited)
 
-**Model answer:** Adam is an optimizer that uses computed gradients to update parameters; mean squared error (MSE) is the function the model is trained to minimize; mean absolute error (MAE) is a reported performance metric. In this setup, MAE does not itself control the weight updates. Unlike MAE, MSE puts increasing relative emphasis on larger absolute errors because of squaring.
+**Model Answer:** An ordinary derivative measures how a function changes with respect to its single independent variable, while a partial derivative measures how it changes with respect to one variable while all the other variables are held constant; with many weights, the partial derivatives together form the gradient. (edited)
 
-## Question 1.5 — Is one noisy epoch proof of overfitting? 
+**Curriculum Reference:** Week 2 Theory §3.3; Week 2 Activity 1 §3; Week 2 Demo 1 §3 ("Terminology note")
 
-**Question:** Validation loss rises slightly for one epoch but falls again in the next. Does this establish overfitting?
+## Question 1.5 — Partial derivatives of the loss
 
-**Model answer:** Not from one fluctuation. Mini-batch training, validation-set sampling and other variation can produce noisy curves. A sustained pattern in which training loss continues to improve while validation loss worsens is stronger evidence of overfitting or deteriorating generalization. Compare multiple epochs and assess validation behavior.
+**Question:** When we take a partial derivative of the loss with respect to one weight, why are the derivatives of terms that do not depend on that weight zero? (edited)
 
+**Model Answer:** A partial derivative changes only that one weight, so all other weights are constants, and the derivative of a constant is zero (e.g. for L = w₁² + 2w₂², ∂L/∂w₁ = 2w₁ because 2w₂² does not change when w₁ changes).
 
-**Related coding practice (binary-classification example):** Fix a missing bias update in a **binary sigmoid/BCE classifier**. This crosses from regression fundamentals into classification; it is deliberately identified as such, rather than relabeled as regression. See [Bias update in a binary classifier](section_01_bias_update.md). The original assertion requiring final loss below `0.45` after 40 updates was wrong: the correct value is around `0.51` for the submitted data. The corrected Markdown guide verifies a decreasing loss and the actual final post-update value.
+**Curriculum Reference:** Week 2 Theory §3.3; Week 2 Activity 1 §3; Week 2 calculus_review.md
+
+## Question 1.6 — Loss, optimizer and metric are different
+
+**Question:** In `model.compile(optimizer="adam", loss="mean_squared_error", metrics=["mae"])`, what do Adam, MSE and MAE each do?
+
+**Model Answer:** Adam is the optimizer that uses the gradients to update the weights; MSE is the loss that training minimizes, and squaring makes large errors count more; MAE is only a metric that reports the average absolute error in the target's units and is not used to update the weights.
+
+**Curriculum Reference:** Week 1 Activity 3 (MLP Regression with Keras); Week 2 Theory §2.3, §2.5; Week 2 Demo 1 §4
+
+## Question 1.7 — Is one noisy epoch proof of overfitting?
+
+**Question:** Why is one noisy epoch not enough to prove overfitting?
+
+**Model Answer:** Validation loss can go up and down a little from epoch to epoch because of changes in the model parameters during training, including those caused by random mini-batches. One noisy epoch is not sufficient evidence of overfitting; a sustained trend where training loss keeps falling while validation loss keeps rising is a common sign of overfitting. (edited)
+
+**Curriculum Reference:** Week 3 "Overfitting and Regularization" slides; Week 3 theory.md; Week 1 Activity 3–4 (Keras regression training curves)
+
+**Related coding practice:** [Bias update in a binary classifier](section_01_bias_update.md).
