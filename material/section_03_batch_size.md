@@ -8,15 +8,17 @@ The Python code blocks are shown in execution order. To run the exercise in Goog
 Using the provided 1D regression dataset ($N = 320$, true line $y = 2x + 1$) and single-neuron Keras model, compare **Full-Batch GD** (`batch_size = 320`) against **Mini-Batch GD** (`batch_size = 32`) when both train for **10 epochs** with `SGD(learning_rate=0.05)`.
 
 **Your tasks:**
+
 1. Train two fresh models (one with `batch_size = 320`, one with `batch_size = 32`) for `10` epochs.
 2. Print each model's final MSE, learned `(w, b)`, and total update steps (`model.optimizer.iterations.numpy()`).
 3. Verify with `assert` statements that Full-Batch runs **10 steps** while Mini-Batch runs **100 steps** and reaches a much lower MSE.
-4. Write a 1–2 sentence explanation of the result. Optionally plot both models' training MSE versus epoch (plot not part of assessment). (edited)
+4. Write a 1–2 sentence explanation of the result. Optionally plot both models' training MSE versus epoch (plot not part of assessment).
 
 ### Expected Notebook Deliverables
+
 1. Printed output for both runs showing `batch_size`, `steps`, `final_mse`, `w`, and `b`.
 2. Passing `assert` verification output confirming `10` vs. `100` steps and accurate recovery of $w \approx 2.0, b \approx 1.0$ by the mini-batch run.
-3. Optional labeled plot showing both training MSE curves across the 10 epochs (plot not part of assessment). (edited)
+3. Optional labeled plot showing both training MSE curves across the 10 epochs (plot not part of assessment).
 4. A 1–2 sentence Markdown explanation answering the interpretation prompt.
 
 ### Starter Code / Data Provided
@@ -48,7 +50,7 @@ def build_model():
 #    (both for epochs=10 using SGD(learning_rate=0.05) and loss="mse").
 # 2. Print final MSE, learned w and b, and total optimizer steps for both runs.
 # 3. Verify step counts (10 vs 100) and convergence with assertions.
-# 4. Explain the results; optionally plot training MSE (plot not part of assessment). (edited)
+# 4. Explain the results; optionally plot training MSE (plot not part of assessment).
 ```
 
 ### Reference Solution
@@ -66,7 +68,7 @@ def run_experiment(batch_size):
     steps = int(model.optimizer.iterations.numpy())
     return {
         "losses": history.history["loss"],
-        "final_mse": float(model.evaluate(x, y, verbose=0)),  # (edited)
+        "final_mse": float(model.evaluate(x, y, verbose=0)),
         "w": float(w[0, 0]),
         "b": float(b[0]),
         "steps": steps,
@@ -86,7 +88,7 @@ assert mini_res["final_mse"] < 0.05, "Mini-Batch should converge near the noise 
 assert abs(mini_res["w"] - 2.0) < 0.1 and abs(mini_res["b"] - 1.0) < 0.1
 print("All verification checks passed!")
 
-# Optional plot comparison (plot not part of assessment) (edited)
+# Optional plot comparison (plot not part of assessment)
 plt.figure(figsize=(7.5, 4))
 plt.plot(range(1, EPOCHS + 1), full_res["losses"], marker="o", label="Full-Batch (B=320, 10 steps)")
 plt.plot(range(1, EPOCHS + 1), mini_res["losses"], marker="s", label="Mini-Batch (B=32, 100 steps)")
@@ -98,10 +100,12 @@ plt.grid(True, alpha=0.3)
 plt.show()
 ```
 
-## Interpret
+## Interpretation prompt
 
-The training loss recorded during an epoch aggregates batch losses as parameters change. The final MSE is evaluated separately with the final model parameters. (edited)
+In 1–2 sentences, explain why the mini-batch model makes more progress over ten epochs in this experiment. Relate your explanation to the update counts, and state whether this proves that mini-batches always perform better.
 
-**Model answer:** For 320 observations, `ceil(320/320)=1` and `ceil(320/32)=10` updates per epoch, giving 10 and 100 steps over ten epochs. The mini-batch model may approach the true coefficients faster *in epochs* here because it updates ten times more often. This is not a universal proof that mini-batches always win in time or final accuracy.
+The training loss recorded during an epoch aggregates batch losses as parameters change. The final MSE is evaluated separately with the final model parameters.
 
-The MSE and coefficient assertions are specific to this dataset and training setup, not general guarantees for batch sizes. (edited)
+**Model answer:** For 320 observations, $\lceil320/320\rceil=1$ and $\lceil320/32\rceil=10$ updates per epoch, giving 10 and 100 steps over ten epochs. The mini-batch model may approach the true coefficients faster *in epochs* here because it updates ten times more often. This is not a universal proof that mini-batches always win in time or final accuracy.
+
+The MSE and coefficient assertions are specific to this dataset and training setup, not general guarantees for batch sizes.

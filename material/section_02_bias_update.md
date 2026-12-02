@@ -1,4 +1,4 @@
-# Section 1 — Bias update in a binary classifier
+# Section 2 — Bias update in a binary classifier
 
 The Python code blocks are shown in execution order. To run the exercise in Google Colab, copy the starter code into a code cell, complete the missing update, then run the single-example check and verification assertions.
 
@@ -6,13 +6,12 @@ The Python code blocks are shown in execution order. To run the exercise in Goog
 
 **Topic:** Sigmoid neuron + BCE, one bias gradient fix
 
-
 **Task Description:**
-Starter code trains a sigmoid neuron but omits the bias gradient update. Add it so training reduces the loss to the expected value after 40 updates. (edited) Then verify against the hand-computed reference from Activity 2.
+Starter code trains a sigmoid neuron but omits the bias gradient update. Add it so training reduces the loss to the expected value after 40 updates. Then verify against the hand-computed reference from Activity 2.
 
 ## Starter code
 
-Replace the TODO in the starter code with the two lines under Reference Solution before running the verification assertions. The single-example check is run separately after training. (edited)
+Complete the missing bias update in the starter code before running the verification assertions. Consult the reference solution after attempting the task. The single-example check is run separately after training.
 
 ```python
 import numpy as np
@@ -28,7 +27,7 @@ for _ in range(40):
     w1 -= eta*np.mean(dz*X[:,0])
     w2 -= eta*np.mean(dz*X[:,1])
     # TODO: bias update missing
-    # Record loss after the completed update (edited)
+    # Record loss after the completed update
     z = X[:,0]*w1 + X[:,1]*w2 + b
     loss_history.append(np.mean(np.logaddexp(0., z) - y*z))
 
@@ -37,11 +36,11 @@ print("Final loss:", loss_history[-1])
 
 ## Deliverables
 
-D1: print("bias grad:", dz) for single-example case → must be -0.5 (edited)
+D1: print("bias grad:", dz) for single-example case → must be -0.5
 
-D2: Full-loop Final loss: printed (expect ~0.5081 after 40 completed updates). (edited)
+D2: Full-loop Final loss: printed (expect ~0.5081 after 40 completed updates).
 
-D3: Optional loss vs. update plot (plot not part of assessment) (edited)
+D3: Optional loss vs. update plot (plot not part of assessment)
 
 D4: Assertions pass
 
@@ -54,7 +53,7 @@ b -= eta*db
 
 ```
 
-Optional visualization (plot not part of assessment) (edited):
+Optional visualization (plot not part of assessment):
 
 ```python
 import matplotlib.pyplot as plt
@@ -81,14 +80,15 @@ print("b:", b)                           # 0.05
 ```python
 assert abs(dz - (-0.5)) < 1e-9           # V1: bias grad single-example
 assert abs(b - 0.05) < 1e-9              # V2: bias after one update
-assert np.isclose(loss_history[-1], 0.5080714914822829, rtol=0, atol=1e-8)  # V3: expected loss (edited)
+assert np.isclose(loss_history[-1], 0.5080714914822829, rtol=0, atol=1e-8)  # V3: expected loss
 assert np.sum(np.diff(loss_history) > 1e-6) <= 3   # V4: stable
 ```
 
 ## Interpret
-- Q. For a single example, why is the bias gradient p - y with no extra factor, while dL/dw1 = (p-y)·x1? (edited)
 
-- Answer: The bias multiplies a constant input of 1, so ∂z/∂b = 1 and the chain rule leaves only dz = p-y. For the full batch, the mean of these individual gradients is used. (edited)
+- Q. For a single example, why is the bias gradient $p-y$ with no extra factor, while $\frac{\partial L}{\partial w_1}=(p-y)x_1$?
+
+- Answer: The bias multiplies a constant input of 1, so $\frac{\partial z}{\partial b}=1$ and the chain rule leaves only $dz=p-y$. For the full batch, the mean of these individual gradients is used.
 
 **Curriculum Reference:**
  Activity 2

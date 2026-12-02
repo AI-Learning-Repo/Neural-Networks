@@ -1,6 +1,5 @@
 # Section 6 — Inspecting CNN feature maps
 
-
 The Python code blocks are shown in execution order. To run the exercise in Google Colab, copy each Python block into a code cell and execute the cells from top to bottom. Results from model training may vary.
 
 ## Coding task — "Look inside the convolution layers"
@@ -83,8 +82,7 @@ keras.utils.set_random_seed(42)
 model = build_model()
 model.summary()
 print("Total parameters:", model.count_params())   # 302026
-assert model.count_params() == starter.count_params() == 302026  # (edited)
-
+assert model.count_params() == starter.count_params() == 302026
 # ---- Task 2: train ----
 model.compile(optimizer="adam",
               loss="sparse_categorical_crossentropy",
@@ -125,7 +123,7 @@ patch3d = pool1[0, 0:2, 0:2, :]                     # (2, 2, 32)
 contrib = np.sum(patch3d * W2[:, :, :, g], axis=(0, 1))   # (32,)
 value2 = contrib.sum() + b2[g]                      # one bias, added once
 print("Contributions shape:", contrib.shape)
-assert contrib.shape == (32,)  # (edited)
+assert contrib.shape == (32,)
 print("Manual:", value2, "Model:", conv2_pre[0, 0, 0, g])
 np.testing.assert_allclose(value2, conv2_pre[0, 0, 0, g], rtol=1e-4, atol=1e-5)
 print("Task 4 OK")
@@ -136,11 +134,11 @@ print("Task 4 OK")
 | Check | How it is verified |
 |---|---|
 | ReLU separated correctly | `ReLU_1`/`ReLU_2` appear in `model.summary()` with 0 params; total is 302,026 (160 + 4,128 + 295,168 + 2,570), same as the starter |
-| Model trains | 2 epochs complete; test accuracy is printed. The original 0.80 target is an indicative benchmark, not a guaranteed pass/fail threshold. (edited) |
+| Model trains | 2 epochs complete; test accuracy is printed. Accuracy may vary between runs. |
 | Correct shapes | `W1 (2,2,1,32)`, `Conv_1 (1,27,27,32)`, `Pool_1 (1,13,13,32)`, `W2 (2,2,32,32)` |
 | Task 3 | Manual value matches `Conv_1` (before ReLU) and `ReLU_1` (after ReLU) |
-| Task 4 | Contributions have shape `(32,)`; their sum + one bias matches `Conv_2` at (0, 0) |
-| Not hard-coded | Examiner changes `f` and `g` (e.g. `f = 10`, `g = 5`) and reruns - checks must still pass |
+| Task 4 | Contributions have shape `(32,)`; their sum + one bias matches `Conv_2` at $(0, 0)$ |
+| Different filters | Change `f` and `g` (e.g. `f = 10`, `g = 5`) and rerun your calculations; the checks should still pass |
 
 ### Interpretation Prompt
 
