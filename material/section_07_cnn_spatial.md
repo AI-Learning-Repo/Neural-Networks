@@ -1,6 +1,5 @@
 # Section 7 — CNN spatial operations
 
-
 **Core ideas:** `VALID` and `SAME` padding; stride; border behavior; pooling windows; channels; effects of shape on the Dense head. The questions below retain all five original ideas.
 
 ## Question 7.1 — Two different reasons for shrinking 

@@ -1,8 +1,6 @@
 # Section 5 — DNN training and evaluation
 
-*Prepared from the corrected submission of Table 5 members. Question 5.5 is a separately labeled course-based editorial addition.*
-
-**Core ideas:** softmax; integer vs one-hot targets; matched categorical loss; train/validation/test data; overfitting; early stopping and restoring the best weights. This section uses the **replacement Table 5 submission**.
+**Core ideas:** softmax; integer vs one-hot targets; matched categorical loss; train/validation/test data; overfitting; early stopping and restoring the best weights. 
 
 ## Question 5.1 — Interpret training and validation loss 
 

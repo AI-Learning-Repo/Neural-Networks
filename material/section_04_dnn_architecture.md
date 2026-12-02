@@ -1,7 +1,5 @@
 # Section 4 — DNN data and architecture
 
-*Table 4 members contributed the DNN coding task. Both closed-book prompts below are course-based editorial additions rather than Table 4 submissions.*
-
 **Core ideas from the submitted coding task:** MNIST's `28×28` grayscale input; CIFAR-10's `32×32×3` RGB input; tensor shapes, Flatten, fully connected layers, ReLU; reusable model builders; parameter counting.
 
 ## Question 4.1 — Why do inputs have different shapes? 

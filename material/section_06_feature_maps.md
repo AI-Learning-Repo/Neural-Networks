@@ -1,6 +1,5 @@
 # Section 6 — Inspecting CNN feature maps
 
-*Prepared from the coding contribution of Table 6 members. Reviewed for technical accuracy and readability. Worked solutions are included.*
 
 The Python code blocks are shown in execution order. To run the exercise in Google Colab, copy each Python block into a code cell and execute the cells from top to bottom. Results from model training may vary.
 

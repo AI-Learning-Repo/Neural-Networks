@@ -13,8 +13,8 @@ The bank contains **29 closed-book practice questions across eight sections** an
 | **1** | Regression, prediction and learning | Members of Table 1 | [Section 1](./section_01_regression_learning.md) |
 | **2** | Binary classification | Members of Table 2 | [Section 2](./section_02_binary_classification.md) |
 | **3** | Optimization and parameter updates | Members of Table 3 | [Section 3](./section_03_optimization.md) |
-| **4** | DNN data and architecture | Course-based editorial questions accompanying Table 4's coding contribution | [Section 4](./section_04_dnn_architecture.md) |
-| **5** | DNN training and evaluation | Members of Table 5, with one labeled editorial addition | [Section 5](./section_05_dnn_evaluation.md) |
+| **4** | DNN data and architecture | Questions accompanying Table 4's coding contribution | [Section 4](./section_04_dnn_architecture.md) |
+| **5** | DNN training and evaluation | Members of Table 5 | [Section 5](./section_05_dnn_evaluation.md) |
 | **6** | CNN feature extraction | Members of Table 6 | [Section 6](./section_06_cnn_features.md) |
 | **7** | CNN spatial operations | Members of Table 7 | [Section 7](./section_07_cnn_spatial.md) |
 | **8** | Complete CNN pipeline | Members of Table 8 | [Section 8](./section_08_cnn_pipeline.md) |

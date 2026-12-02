@@ -1,7 +1,5 @@
 # Section 2 — Binary classification
 
-*Prepared from the submission of Table 2 members; related short questions have been combined.*
-
 **Core ideas:** class-0/class-1 labels, probabilities and odds, logit, sigmoid, thresholds, binary cross-entropy, and the difference from regression. The original eleven short questions are preserved below as grouped checks.
 
 ## Question 2.1 — Regression output or binary-classification output? 

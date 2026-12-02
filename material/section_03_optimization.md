@@ -1,7 +1,5 @@
 # Section 3 — Optimization and parameter updates
 
-*Prepared from the submission of Table 3 members; the resubmitted file matches the earlier submission.*
-
 **Core ideas:** optimizer versus backprop; direction of updates; learning rate diagnostics; full batch, mini-batch, SGD; epoch versus training step.
 
 ## Question 3.1 — Read a gradient table 

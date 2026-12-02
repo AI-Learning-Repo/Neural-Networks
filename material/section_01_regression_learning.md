@@ -1,7 +1,5 @@
 # Section 1 — Regression, prediction and learning
 
-*Prepared from the submission of Table 1 members; reviewed for technical accuracy and readability.*
-
 **Core ideas:** weighted-sum prediction; linear regression output; signed error versus squared-error loss; gradients; backpropagation versus parameter updates; learning-rate behavior.
 
 ## Question 1.1 — Why doesn't loss calculation change a weight? 

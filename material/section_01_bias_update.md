@@ -1,6 +1,5 @@
 # Section 1 — Bias update in a binary classifier
 
-*Prepared from the coding contribution of Table 1 members. Reviewed for technical accuracy and readability. Worked solutions are included.*
 
 The Python code blocks are shown in execution order. To run the exercise in Google Colab, copy each Python block into a code cell and execute the cells from top to bottom. Results from model training may vary.
 

@@ -1,7 +1,5 @@
 # Section 8 — Complete CNN pipeline
 
-*Prepared from the submission of Table 8 members; related short questions have been combined.*
-
 **Core ideas:** Conv → Pool → Flatten → Dense → Softmax; layer purposes; shapes; overfitting diagnosis. The original nine short prompts are grouped into three better-connected questions.
 
 ## Question 8.1 — Explain the architecture 
