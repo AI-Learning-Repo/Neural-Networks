@@ -4,58 +4,102 @@ The Python code blocks are shown in execution order. To run the exercise in Goog
 
 ## Coding task
 
-Fit the same one-neuron regression model for 10 epochs with full batch `320` and mini-batch `32`. Predict the number of optimizer steps in each run, compare final weight/bias, and explain why different batch sizes lead to different progress within the same number of epochs. The **exact step counts** are verified; measured MSE varies and is not judged by a brittle threshold.
+### Problem Statement: Comparing Full-Batch vs. Mini-Batch Gradient Descent
+Using the provided 1D regression dataset ($N = 320$, true line $y = 2x + 1$) and single-neuron Keras model, compare **Full-Batch GD** (`batch_size = 320`) against **Mini-Batch GD** (`batch_size = 32`) when both train for **10 epochs** with `SGD(learning_rate=0.05)`.
 
-## Training and optimizer-step comparison
+**Your tasks:**
+1. Train two fresh models (one with `batch_size = 320`, one with `batch_size = 32`) for `10` epochs.
+2. Print each model's final MSE, learned `(w, b)`, and total update steps (`model.optimizer.iterations.numpy()`).
+3. Verify with `assert` statements that Full-Batch runs **10 steps** while Mini-Batch runs **100 steps** and reaches a much lower MSE.
+4. Plot both models' Training MSE vs. Epoch on the same chart and write a 1–2 sentence explanation of the result.
+
+### Expected Notebook Deliverables
+1. Printed output for both runs showing `batch_size`, `steps`, `final_mse`, `w`, and `b`.
+2. Passing `assert` verification output confirming `10` vs. `100` steps and accurate recovery of $w \approx 2.0, b \approx 1.0$ by the mini-batch run.
+3. One labeled plot showing both Training MSE curves across the 10 epochs.
+4. A 1–2 sentence Markdown explanation answering the interpretation prompt.
+
+### Starter Code / Data Provided
 
 ```python
 import numpy as np
 import tensorflow as tf
 import matplotlib.pyplot as plt
 
-rng = np.random.default_rng(42)
+# Simple synthetic dataset (N = 320, standardized x)
+np.random.seed(42)
 N = 320
-x_raw = rng.standard_normal((N,1)).astype('float32')
-x = (x_raw-x_raw.mean())/x_raw.std()
-y = 2*x + 1 + .05*rng.standard_normal((N,1)).astype('float32')
+x_raw = np.random.randn(N, 1).astype(np.float32)
+x = (x_raw - x_raw.mean()) / x_raw.std()
+y = 2.0 * x + 1.0 + 0.05 * np.random.randn(N, 1).astype(np.float32)
 
 def build_model():
-    return tf.keras.Sequential([tf.keras.Input(shape=(1,)),
-         tf.keras.layers.Dense(1,kernel_initializer='zeros',bias_initializer='zeros')])
+    return tf.keras.Sequential([
+        tf.keras.layers.Input(shape=(1,)),
+        tf.keras.layers.Dense(
+            1,
+            kernel_initializer="zeros",
+            bias_initializer="zeros"
+        )
+    ])
 
-def experiment(batch_size):
-    tf.keras.utils.set_random_seed(42)
-    model=build_model()
-    model.compile(optimizer=tf.keras.optimizers.SGD(learning_rate=.05),loss='mse')
-    history=model.fit(x,y,epochs=10,batch_size=batch_size,verbose=0)
-    final_mse=float(model.evaluate(x,y,verbose=0))
-    w,b=model.layers[-1].get_weights()
-    return dict(model=model,history=history,steps=int(model.optimizer.iterations.numpy()),
-                mse=final_mse,w=float(w[0,0]),b=float(b[0]))
-
-full=experiment(320)
-mini=experiment(32)
-for label,r in [('Full batch',full),('Mini batch',mini)]:
-    print(f'{label:12} steps={r["steps"]:3d} final MSE={r["mse"]:.5f} w={r["w"]:.3f} b={r["b"]:.3f}')
-assert full['steps']==10 and mini['steps']==100
-print('Exact step counts verified.')
+# TODO:
+# 1. Train one model with batch_size=320 and one with batch_size=32
+#    (both for epochs=10 using SGD(learning_rate=0.05) and loss="mse").
+# 2. Print final MSE, learned w and b, and total optimizer steps for both runs.
+# 3. Verify step counts (10 vs 100) and convergence with assertions.
+# 4. Plot Training MSE vs. Epoch for both models.
 ```
 
-## Supplied plot
-
-Each epoch uses all 320 training observations once. The minibatch case performs ten updates *within* each epoch instead of one.
-
-## Supplied training-loss curves
+### Reference Solution
 
 ```python
-plt.figure(figsize=(7,4))
-plt.plot(range(1,11),full['history'].history['loss'],label='Batch 320 — 10 updates total',marker='o')
-plt.plot(range(1,11),mini['history'].history['loss'],label='Batch 32 — 100 updates total',marker='o')
-plt.xlabel('Epoch');plt.ylabel('Training mean squared error')
-plt.title('Batch size changes optimizer steps per epoch');plt.legend();plt.grid(alpha=.25)
+EPOCHS = 10
+LR = 0.05
+
+def run_experiment(batch_size):
+    tf.keras.utils.set_random_seed(42)
+    model = build_model()
+    model.compile(optimizer=tf.keras.optimizers.SGD(learning_rate=LR), loss="mse")
+    history = model.fit(x, y, epochs=EPOCHS, batch_size=batch_size, verbose=0)
+    w, b = model.layers[0].get_weights()
+    steps = int(model.optimizer.iterations.numpy())
+    return {
+        "losses": history.history["loss"],
+        "final_mse": float(model.evaluate(x, y, verbose=0)),  # (edited)
+        "w": float(w[0, 0]),
+        "b": float(b[0]),
+        "steps": steps,
+    }
+
+full_res = run_experiment(batch_size=320)
+mini_res = run_experiment(batch_size=32)
+
+print(f"Full-Batch (B=320): steps={full_res['steps']}, MSE={full_res['final_mse']:.4f}, w={full_res['w']:.3f}, b={full_res['b']:.3f}")
+print(f"Mini-Batch (B=32):  steps={mini_res['steps']}, MSE={mini_res['final_mse']:.4f}, w={mini_res['w']:.3f}, b={mini_res['b']:.3f}")
+
+# Verification assertions
+assert full_res["steps"] == 10, f"Expected 10 steps, got {full_res['steps']}"
+assert mini_res["steps"] == 100, f"Expected 100 steps, got {mini_res['steps']}"
+assert full_res["final_mse"] > 0.3, "Full-Batch should still be under-converged after 10 steps"
+assert mini_res["final_mse"] < 0.05, "Mini-Batch should converge near the noise floor"
+assert abs(mini_res["w"] - 2.0) < 0.1 and abs(mini_res["b"] - 1.0) < 0.1
+print("All verification checks passed!")
+
+# Plot comparison
+plt.figure(figsize=(7.5, 4))
+plt.plot(range(1, EPOCHS + 1), full_res["losses"], marker="o", label="Full-Batch (B=320, 10 steps)")
+plt.plot(range(1, EPOCHS + 1), mini_res["losses"], marker="s", label="Mini-Batch (B=32, 100 steps)")
+plt.xlabel("Epoch")
+plt.ylabel("Training MSE")
+plt.title("Full-Batch vs. Mini-Batch SGD Over 10 Epochs")
+plt.legend()
+plt.grid(True, alpha=0.3)
 plt.show()
 ```
 
 ## Interpret
 
-For 320 observations, `ceil(320/320)=1` and `ceil(320/32)=10` updates per epoch, giving 10 and 100 steps over ten epochs. The mini-batch model may approach the true coefficients faster *in epochs* here because it updates ten times more often. This is not a universal proof that mini-batches always win in time or final accuracy.
+**Model answer:** For 320 observations, `ceil(320/320)=1` and `ceil(320/32)=10` updates per epoch, giving 10 and 100 steps over ten epochs. The mini-batch model may approach the true coefficients faster *in epochs* here because it updates ten times more often. This is not a universal proof that mini-batches always win in time or final accuracy.
+
+The MSE and coefficient assertions are specific to this dataset and training setup, not general guarantees for batch sizes. (edited)
