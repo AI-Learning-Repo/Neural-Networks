@@ -6,7 +6,7 @@
 > **Please note:** The exam will take place on Thursday, not Monday, 7 December.
 >
 > - To avoid overcrowding and provide a better exam environment, students will be divided into two groups, with a maximum of 20 students in the exam room at a time.
-> - Students will be assigned to groups pseudo-randomly. One group will take the exam in the morning and the other in the afternoon. Group assignments will be communicated in advance.
+> - One group will take the exam in the morning and the other in the afternoon. Group assignments will be communicated in advance.
 > - [Selected exam questions](./material/question_bank.md)
 > - The exam will be based primarily on the questions you selected. As promised, at least **50% of the exam** will come from your selection, and the actual proportion is expected to be considerably higher.
 
