@@ -24,7 +24,6 @@
 ## Morning Group
 
 - **Time:** 09:00–13:00
-- **Room:** To be announced
 - **Enrolment key:** `ML-NN-2026`
 
 **Schedule:**
@@ -38,7 +37,6 @@
 ## Afternoon Group
 
 - **Time:** 13:30–17:00
-- **Room:** To be announced
 - **Enrolment key:** `ML-NN-2026`
 
 **Schedule:**
