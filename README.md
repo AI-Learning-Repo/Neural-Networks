@@ -10,6 +10,12 @@
 > - [Selected exam questions](./material/question_bank.md)
 > - The exam will be based primarily on the questions you selected. As promised, at least **50% of the exam** will come from your selection, and the actual proportion is expected to be considerably higher.
 
+----
+
+> [!IMPORTANT]
+> - [Neural Network: course feedback **before Thursday**](https://ojp.metropolia.fi/lomakkeet/1/lomake.html?code=VFgwMEVZMzMtMzAwOQ==&lang=en)
+
+
 ---
 
 ## Exam Recording Instructions
